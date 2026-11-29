@@ -1,5 +1,25 @@
 [
  {
+  "source": "L'EnerGeek",
+  "titre": "Transition énergétique : les nouvelles technologies mettent aussi les assureurs à l’épreuve",
+  "lien": "https://lenergeek.com/2026/11/29/transition-energetique-nouvelles-technologies-assurance/",
+  "auteur": "Paolo Garoscio",
+  "resume": "L'Institut des actuaires identifie une tension d'assurabilité liée au manque de recul sur les installations de transition énergétique. Pour des projets mobilisant des capitaux importants, la capacité à évaluer et à couvrir les risques techniques pourrait conditionner certains […]",
+  "pub": "2026-11-29",
+  "ts": 1795939200.0,
+  "vu": "2026-11-29"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Les électrolytes en suspension de MnO₂ ouvrent la voie à des batteries à flux redox au manganèse hautes performances",
+  "lien": "https://www.enerzine.com/les-electrolytes-en-suspension-de-mno%e2%82%82-ouvrent-la-voie-a-des-batteries-a-flux-redox-au-manganese-hautes-performances/200734-2026-11",
+  "auteur": "La rédaction",
+  "resume": "Les batteries à flux redox sont des candidates prometteuses pour le stockage d’énergie à grande échelle en raison de leur sécurité, de leur longue durée de vie et de la possibilité d’ajuster indépendamment leur puissance et leur capacité énergétique. Parmi elles, les systèmes à […]",
+  "pub": "2026-11-29",
+  "ts": 1795932600.0,
+  "vu": "2026-11-29"
+ },
+ {
   "source": "pv magazine",
   "titre": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
   "lien": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
@@ -51,9 +71,19 @@
  },
  {
   "source": "GreenUnivers",
+  "titre": "Bay Wa r.e. prépare sa première centrale solaire flottante en France",
+  "lien": "https://www.greenunivers.com/2026/11/bay-wa-r-e-prepare-sa-premiere-centrale-solaire-flottante-en-france-440015/",
+  "auteur": "Jean-Philippe Pié",
+  "resume": "Difficultés financières de la maison-mère allemande et en France, réduction d’effectifs, des coûts, réorganisation… Ces vicissitudes n’ont pas empêché Bay Wa r.e. d’être présent cette semaine et comme chaque année au Salon des maires, avec un stand et une équipe. La filiale […]",
+  "pub": "2026-11-27",
+  "ts": 1795797513.0,
+  "vu": "2026-11-29"
+ },
+ {
+  "source": "GreenUnivers",
   "titre": "L’agenda de la transition énergétique",
   "lien": "https://www.greenunivers.com/2026/11/lagenda-de-la-transition-energetique-285-440027/",
-  "auteur": "Paul Messad",
+  "auteur": "GreenUnivers",
   "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique […]",
   "pub": "2026-11-27",
   "ts": 1795795756.0,
@@ -1538,145 +1568,5 @@
   "pub": "2026-11-19",
   "ts": 1795055891.0,
   "vu": "2026-11-19"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "La réserve secondaire fait plonger les revenus d’octobre [Observatoire des batteries]",
-  "lien": "https://www.greenunivers.com/2026/11/la-reserve-secondaire-fait-plonger-les-revenus-en-octobre-observatoire-des-batteries-438957/",
-  "auteur": "Jacopo Landi",
-  "resume": "Troisième rendez-vous de l’observatoire mensuel de GreenUnivers sur les revenus des batteries en France, réalisé en collaboration avec Aurora Energy Research et Clean Horizon. Les revenus d’une batterie française de deux heures chutent fortement au mois d’octobre, à cause d’une […]",
-  "pub": "2026-11-18",
-  "ts": 1795019643.0,
-  "vu": "2026-11-19"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Le Conseil d'État valide le caractère non-régularisable du projet éolien du Mont des Quatre-Faux",
-  "lien": "https://www.actu-environnement.com/ae/news/conseil-etat-eolien-mont-quatre-faux-regularisation-48818.php4",
-  "auteur": "",
-  "resume": "Par un arrêt du 13 novembre 2026, le Conseil d'État a rejeté la requête de la ministre de la Transition écologique et d'une société éolienne demandant l'annulation d'une décision annulant elle-même les arrêtés autorisant l'exploitation d'éolienn...",
-  "pub": "2026-11-18",
-  "ts": 1795015827.0,
-  "vu": "2026-11-19"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Budget : le Sénat fait un premier pas vers la suppression de la révision du « S21 »",
-  "lien": "https://www.greenunivers.com/2026/11/budget-le-senat-fait-un-premier-pas-vers-la-suppression-de-la-revision-du-s21-439065/",
-  "auteur": "Paul Messad",
-  "resume": "Le sénateur Jean-François Husson, rapporteur sur les crédits « énergie », vient de déposer un amendement favorable au maintien des tarifs garantis aux installations photovoltaïques couvertes par l’arrêté tarifaire dit « S21 ». Dans L’article Budget : le Sénat fait un premier pas […]",
-  "pub": "2026-11-18",
-  "ts": 1795012940.0,
-  "vu": "2026-11-19"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Zendure et Sobry : comment ZENKI AI pilote les batteries d’un foyer solaire",
-  "lien": "https://lenergeek.com/2026/11/18/zendure-sobry-comment-zenki-ai-pilote-batteries-foyer-solaire/",
-  "auteur": "Aurélie Giraud",
-  "resume": "Dans le sud de la France, trois unités SolarFlow 2400 AC de Zendure ont été associées à une installation photovoltaïque de 6,6 kWc et à l’offre dynamique de Sobry. Le système ZENKI AI organise la charge et la décharge des batteries selon les prix de l’électricité. L’article […]",
-  "pub": "2026-11-18",
-  "ts": 1795011060.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Flexicity (Veolia) veut agréger 600 MW de batteries en 2027",
-  "lien": "https://www.greenunivers.com/2026/11/flexicity-veolia-veut-agreger-600-mw-de-batteries-en-2027-438486/",
-  "auteur": "Jacopo Landi",
-  "resume": "De 25 personnes en 2022 à 89 collaborateurs aujourd’hui : l’activité dans la flexibilité de Véolia a bien grandi. L’article Flexicity (Veolia) veut agréger 600 MW de batteries en 2027 est apparu en premier sur GreenUnivers .",
-  "pub": "2026-11-18",
-  "ts": 1795010995.0,
-  "vu": "2026-11-19"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Électricité : pourquoi un prix de marché plus bas peut coûter des milliards à l’État",
-  "lien": "https://lenergeek.com/2026/11/18/electricite-prix-bas-compensation-soutiens-2035-cour-comptes/",
-  "auteur": "Jean-Baptiste Giraud",
-  "resume": "Dans certaines hypothèses étudiées par la Cour des comptes, les soutiens publics aux énergies renouvelables et au biogaz pourraient atteindre 10 à 14 milliards d’euros par an à l’horizon 2035. L’évolution des prix de marché, mais aussi le rythme de l’électrification […]",
-  "pub": "2026-11-18",
-  "ts": 1795008000.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "pv magazine France",
-  "titre": "CVE développe une centrale solaire dimensionnée aux besoins énergétiques de Tours Métropole Val de Loire",
-  "lien": "https://www.pv-magazine.fr/2026/11/18/cve-developpe-une-centrale-solaire-dimensionnee-aux-besoins-energetiques-de-tours-metropole-val-de-loire/",
-  "auteur": "Francois Puthod",
-  "resume": "La collectivité tourangelle et le producteur d’EnR ont signé partenariat de 30 ans pour développer une centrale photovoltaïque de 5,16 MWc sur l’ancien site d’enfouissement de La Billette, à Joué-lès-Tours.",
-  "pub": "2026-11-18",
-  "ts": 1795006800.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "pv magazine",
-  "titre": "Why AI data centers need storage beyond conventional backup power",
-  "lien": "https://www.pv-magazine.com/2026/11/18/why-ai-data-centers-need-storage-beyond-conventional-backup-power/",
-  "auteur": "Bernadette Geyer",
-  "resume": "As AI workloads introduce sharper power fluctuations, battery storage is moving closer to computing infrastructure. EVE Energy’s AIDC portfolio illustrates how grid-scale systems, high-rate backup cabinets, and rack-level batteries address different operating demands.",
-  "pub": "2026-11-18",
-  "ts": 1794997800.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "Révolution Énergétique",
-  "titre": "Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ?",
-  "lien": "https://www.revolution-energetique.com/actus/comment-calculer-son-taux-dautoconsommation-avant-dinstaller-une-batterie-solaire/",
-  "auteur": "Contenu sponsorisé",
-  "resume": "Le calcul tient en une ligne : (production − électricité injectée) ÷ production, sur 12 mois, puis mois par mois. La production se lit sur l’onduleur. […] L’article Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ? est apparu en premier sur […]",
-  "pub": "2026-11-18",
-  "ts": 1794992459.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Avis de marchés publics dans le PV en France",
-  "lien": "https://www.pv-magazine.fr/2026/11/18/avis-de-marches-publics-dans-le-pv-en-france-147/",
-  "auteur": "Francois Puthod",
-  "resume": "Retrouvez chaque semaine dans pv magazine les appels d’offres publiés relatifs aux projets photovoltaïques en France.",
-  "pub": "2026-11-18",
-  "ts": 1794992400.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "« Voyager 1 s'apprête à franchir un seuil historique : j'allais avoir 8 ans lorsqu'elle a décollé et elle a marqué ma vie »",
-  "lien": "https://www.futura-sciences.com/sciences/actualites/astronomie-voyager-1-apprete-franchir-seuil-historique-jallais-avoir-8-ans-lorsquelle-decolle-elle-marque-vie-139256/",
-  "auteur": "Laurent Sacco, Journaliste scientifique",
-  "resume": "Près d'un demi-siècle après son lancement, Voyager 1 s'apprête à établir un nouveau record historique. Mais l'extraordinaire aventure de cette sonde spatiale ne se mesure pas seulement en milliards de kilomètres. Elle a aussi bouleversé notre vision du Système solaire et marqué […]",
-  "pub": "2026-11-18",
-  "ts": 1794988867.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "pv magazine",
-  "titre": "Austrian company develops 1.2 kW Stirling-based heat and power system to complement solar PV in winter",
-  "lien": "https://www.pv-magazine.com/2026/11/18/austrian-company-develops-1-2-kw-stirling-based-heat-and-power-system-to-complement-solar-pv-in-winter/",
-  "auteur": "Emiliano Bellini",
-  "resume": "Frauscher Motors has integrated a Stirling generator into a wood-pellet heating system to produce electricity during the heating season, when photovoltaic yields are typically lower. The generator can deliver up to 1.2 kW of electrical power, with a reported electrical […]",
-  "pub": "2026-11-18",
-  "ts": 1794988546.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Avec 500 MW et 95 % de critère prix, l’AO « super neutre » aiguise la concurrence entre les filières",
-  "lien": "https://www.pv-magazine.fr/2026/11/18/avec-500-mw-et-95-de-critere-prix-lao-super-neutre-aiguise-la-concurrence-entre-les-filieres/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Avec seulement 500 MW ouverts aux filières photovoltaïque, éolienne terrestre et hydroélectrique, la première période de l'appel d'offres « PPE3 Neutre », attendue en janvier 2027, suscite les critiques du secteur renouvelable.",
-  "pub": "2026-11-18",
-  "ts": 1794987000.0,
-  "vu": "2026-11-18"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Réseaux électriques : accord européen pour accélérer les autorisations",
-  "lien": "https://lenergeek.com/2026/11/18/reseaux-electriques-accord-europeen-autorisations-18-novembre-2026/",
-  "auteur": "Paolo Garoscio",
-  "resume": "Le Conseil et le Parlement européen ont trouvé un compromis sur les autorisations des réseaux, des renouvelables et du stockage. Le texte doit encore être adopté avant sa transposition nationale. L’article Réseaux électriques : accord européen pour accélérer les autorisations […]",
-  "pub": "2026-11-18",
-  "ts": 1794977445.0,
-  "vu": "2026-11-18"
  }
 ]
