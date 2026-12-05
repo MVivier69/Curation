@@ -1,5 +1,95 @@
 [
  {
+  "source": "pv magazine",
+  "titre": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+  "lien": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+  "auteur": "Emiliano Bellini",
+  "resume": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes.",
+  "pub": "2026-12-05",
+  "ts": 1796461200.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Solaire : pourquoi Amarenco réunit 147 centrales dans un seul financement",
+  "lien": "https://lenergeek.com/2026/12/05/amarenco-sonata-2-financement-photovoltaique-147-centrales/",
+  "auteur": "Paolo Garoscio",
+  "resume": "Amarenco a sécurisé 72 millions d’euros auprès du Crédit Agricole pour construire 147 centrales photovoltaïques. Derrière les 47,4 MWc de Sonata 2, il y a surtout des installations de taille très différente à financer ensemble. L’article Solaire : pourquoi Amarenco réunit 147 […]",
+  "pub": "2026-12-05",
+  "ts": 1796456034.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "CleanTechnica",
+  "titre": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+  "lien": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+  "auteur": "Guest Contributor",
+  "resume": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and […]",
+  "pub": "2026-12-05",
+  "ts": 1796428920.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
+  "lien": "https://lenergeek.com/2026/12/04/royaume-uni-stockage-longue-duree-ofgem-2026/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Le 4 décembre 2026, Ofgem a retenu seize projets britanniques de stockage de longue durée. Derrière les 7,645 GW annoncés, l’eau devrait fournir près des deux tiers de l’énergie restituable. Les décisions d’investissement, elles, restent à prendre. L’article Stockage électrique […]",
+  "pub": "2026-12-04",
+  "ts": 1796423804.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
+  "lien": "https://lenergeek.com/2026/12/04/francois-hollande-lci-nucleaire-renouvelables-electrifier-usages/",
+  "auteur": "Paolo Garoscio",
+  "resume": "Sur LCI le 4 décembre 2026, François Hollande défend le nucléaire et les renouvelables. Il veut électrifier davantage les usages et maîtriser les prix. L’article Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages est apparu en […]",
+  "pub": "2026-12-04",
+  "ts": 1796404978.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Eolien en mer : la révision des tarifs souhaitée par EDF fait des envieux",
+  "lien": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-tarifs-souhaitee-par-edf-fait-des-envieux-440647/",
+  "auteur": "GreenUnivers",
+  "resume": "Mise à jour le 04/12/2026 : dépôt d’un nouvel amendement par le sénateur Michel Canévet*Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation des tarifs obtenus par les parcs éoliens […]",
+  "pub": "2026-12-04",
+  "ts": 1796401857.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "Batiactu",
+  "titre": "Révisions de contrats solaires : la filière en appelle au président de la République",
+  "lien": "https://www.batiactu.com/edito/revisions-contrats-solaires-filiere-appelle-au-president-76047.php",
+  "auteur": "Batiactu",
+  "resume": "CRITIQUE. La filière solaire hausse le ton et en appelle directement à Emmanuel Macron. Soutenues notamment par le Medef et la Capeb, plusieurs organisations professionnelles demandent l'abandon des dispositions du projet de loi de finances pour 2027 menaçant certains contrats […]",
+  "pub": "2026-12-04",
+  "ts": 1796398905.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Valeco prépare une première grosse batterie, de trois heures",
+  "lien": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
+  "auteur": "Jacopo Landi",
+  "resume": "Le développeur-producteur Valeco, filiale française de l’énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de L’article Valeco prépare une première grosse batterie, de […]",
+  "pub": "2026-12-04",
+  "ts": 1796397788.0,
+  "vu": "2026-12-05"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Tarifs S06-S10 : les producteurs d’énergie, les agriculteurs et le secteur bancaire dénoncent un passage en force",
+  "lien": "https://www.pv-magazine.fr/2026/12/04/tarifs-s06-s10-les-producteurs-denergie-les-agriculteurs-et-le-secteur-bancaire-denoncent-un-passage-en-force/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "La perspective de résilier 222 000 contrats photovoltaïques signés entre 2006 et 2010 suscite une forte mobilisation. À travers pétitions et lettres ouvertes, les acteurs du secteur fustigent une rupture de confiance et alertent sur les conséquences économiques d'une telle […]",
+  "pub": "2026-12-04",
+  "ts": 1796396400.0,
+  "vu": "2026-12-05"
+ },
+ {
   "source": "Enerzine",
   "titre": "Batteries lithium et centres de tri : face au feu, la première intervention repose sur vos équipes",
   "lien": "https://www.enerzine.com/batteries-lithium-incendie-centre-de-tri-premiere-intervention/201981-2026-12",
@@ -1708,225 +1798,5 @@
   "pub": "2026-11-25",
   "ts": 1795576200.0,
   "vu": "2026-11-25"
- },
- {
-  "source": "Enerplan",
-  "titre": "Le solaire vu par 100 maires",
-  "lien": "https://www.enerplan.asso.fr/maires-solaires/",
-  "auteur": "Marlène CHALVIN",
-  "resume": "",
-  "pub": "2026-11-24",
-  "ts": 1795539339.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Fonds chaleur, programmes CEE… : les coups de rabot budgétaire ne passent vraiment pas",
-  "lien": "https://www.greenunivers.com/2026/11/fonds-chaleur-programmes-cee-les-coups-de-rabot-budgetaire-ne-passent-vraiment-pas-439559/",
-  "auteur": "GreenUnivers",
-  "resume": "Dans la chaleur renouvelable et les économies d’énergie, les esprits continuent à… s’échauffer. Les coupes budgétaires que Matignon a annoncées pour le Fonds chaleur, le Fonds vert et plusieurs programmes financés par les certificats d’économies d’énergie ne passent pas et […]",
-  "pub": "2026-11-24",
-  "ts": 1795539109.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Renouvelables, data centers : le Congrès américain prépare un choc de simplification",
-  "lien": "https://www.greenunivers.com/2026/11/renouvelables-data-centers-le-congres-americain-prepare-un-choc-de-simplification-439521/",
-  "auteur": "Romain Chicheportiche",
-  "resume": "Le Sénat américain a approuvé le 19 novembre le projet de loi “Bipartisan American Affordability and Jobs Act”. Le texte vise à simplifier les procédures administratives fédérales pour les projets de production d’énergie, de construction de lignes électriques et de centres de […]",
-  "pub": "2026-11-24",
-  "ts": 1795533025.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "En Allemagne, les défaillances d’entreprises du solaire et du stockage touchent désormais des acteurs de grande taille",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/en-allemagne-les-defaillances-dentreprises-du-solaire-et-du-stockage-touchent-desormais-des-acteurs-de-grande-taille/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Les secteurs du photovoltaïque et du stockage par batteries ont représenté 10 des 103 défaillances de grandes entreprises enregistrées en Allemagne au troisième trimestre 2026. Les procédures concernent désormais davantage de développeurs de projets et de fabricants de […]",
-  "pub": "2026-11-24",
-  "ts": 1795532400.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "NW renforce ses ambitions dans le stockage avec 200 millions d’euros d’investissements en France",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/nw-renforce-ses-ambitions-dans-le-stockage-avec-200-millions-deuros-dinvestissements-en-france/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "À l’occasion du sommet Choose France, le groupe NW a annoncé un investissement de 200 millions d’euros pour déployer 400 systèmes de stockage par batteries, dont 300 en France. Chaque unité JBox affiche une puissance de 1 MW pour une capacité de 2,5 MWh.",
-  "pub": "2026-11-24",
-  "ts": 1795528800.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "TVA à 5,5 % sur le solaire : la résistance à la grêle RG5 comme nouveau critère",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/tva-a-55-sur-le-solaire-la-resistance-a-la-grele-comme-critere-fiscal/",
-  "auteur": "Francois Puthod",
-  "resume": "Un arrêté révisant la TVA à 5,5 % sur les installations photovoltaïques inférieures à 9 kWc a été publié le 25 novembre. Il impose des panneaux résistant à la grêle RG5 et une installation par un professionnel qualifié.",
-  "pub": "2026-11-24",
-  "ts": 1795527000.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Une centrale photovoltaïque de 450 kWc adaptée aux contraintes aéroportuaires",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/une-centrale-photovoltaique-de-450-kwc-adaptee-aux-contraintes-aeroportuaires/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "L’installateur occitan Union Solaire a réalisé une centrale photovoltaïque de 450 kWc sur la toiture multipans d’un bâtiment à Carcassonne. Situé à proximité de l’aéroport, le site a nécessité le recours à des modules anti-éblouissement répondant aux exigences de la Direction […]",
-  "pub": "2026-11-24",
-  "ts": 1795525200.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "Planète X2 : les astronomes pensent avoir décelé les traces d’un nouveau monde deux fois plus massif que la Terre aux confins du Système solaire !",
-  "lien": "https://www.futura-sciences.com/sciences/actualites/planete-x2-planete-x2-astronomes-pensent-avoir-decele-traces-nouveau-monde-deux-fois-plus-massif-terre-confins-systeme-solaire-139565/",
-  "auteur": "Laurent Sacco, Journaliste scientifique",
-  "resume": "Et si le Système solaire abritait une planète encore inconnue plus massive que la Terre ? Des astronomes pensent avoir identifié les caractéristiques de ce monde hypothétique, dissimulé bien au-delà de Neptune. Ils pensent qu'on pourrait prochainement mettre leur théorie à […]",
-  "pub": "2026-11-24",
-  "ts": 1795516023.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Thermasol valorise la chaleur produite par les panneaux photovoltaïques",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/thermasol-valorise-la-chaleur-produite-par-les-panneaux-photovoltaiques/",
-  "auteur": "Francois Puthod",
-  "resume": "Produisant trois fois plus de chaleur au mètre carré qu’un module standard, le panneau hybride PVT air 550 développé par Themasol a de multiples applications possibles : la production d’électricité, le séchage sans combustible fossile et le chauffage des bâtiments.",
-  "pub": "2026-11-24",
-  "ts": 1795514400.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Cent communes racontent ce que le solaire leur rapporte, à l’ouverture du Salon des maires",
-  "lien": "https://www.lechodusolaire.fr/cent-communes-racontent-ce-que-le-solaire-leur-rapporte-a-la-veille-du-salon-des-maires/",
-  "auteur": "F. Fassot",
-  "resume": "À l’ouverture du Salon des maires et des collectivités locales, Enerplan et le collectif Tous Solaires publient les témoignages de cent communes qui ont porté un projet solaire. Tous les élus qui y prennent la parole recommandent à leurs homologues de se lancer, alors que la […]",
-  "pub": "2026-11-24",
-  "ts": 1795512413.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Le soutien aux renouvelables électriques pourrait coûter de 6 à 14 milliards d’euros par an à l’État d’ici 2035",
-  "lien": "https://www.lechodusolaire.fr/le-soutien-aux-renouvelables-electriques-pourrait-couter-de-6-a-14-milliards-deuros-par-an-a-letat-dici-2035/",
-  "auteur": "F. Fassot",
-  "resume": "Dans une note publiée le 16 novembre, la Cour des comptes évalue à 13,2 milliards d’euros les soutiens de l’État à la production d’énergie en 2025, dont 7,7 milliards pour l’électricité renouvelable. Elle projette une facture de 6 à 8 milliards par an de 2030 à 2035 avec un prix […]",
-  "pub": "2026-11-24",
-  "ts": 1795512385.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "NW investit 200 M€ dans 400 batteries de stockage, dont 300 en France",
-  "lien": "https://www.lechodusolaire.fr/nw-investit-200-me-dans-400-batteries-de-stockage-dont-300-en-france/",
-  "auteur": "F. Fassot",
-  "resume": "Le groupe français NW a annoncé le 23 novembre, à l’occasion de Choose France, un investissement de 200 M€ pour accompagner le déploiement de 400 unités de stockage d’électricité par batteries de 1 MW et 2,5 MWh chacune, dont 300 en France. L’ensemble représente 1 GWh de […]",
-  "pub": "2026-11-24",
-  "ts": 1795512348.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Les Vingt-Sept et le Parlement européen s’accordent pour accélérer les permis des renouvelables, du stockage et des réseaux",
-  "lien": "https://www.lechodusolaire.fr/les-vingt-sept-et-le-parlement-europeen-saccordent-pour-accelerer-les-permis-des-renouvelables-du-stockage-et-des-reseaux/",
-  "auteur": "F. Fassot",
-  "resume": "Le Conseil de l’UE et le Parlement européen sont parvenus, dans la nuit du 17 au 18 novembre, à un accord provisoire sur la directive qui accélère les procédures d’autorisation des projets renouvelables, des réseaux électriques et du stockage. Les États membres pourront présumer […]",
-  "pub": "2026-11-24",
-  "ts": 1795512323.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Arkolia boucle 168 M€ pour financer 180 MW de projets solaires à mettre en service en 2027",
-  "lien": "https://www.lechodusolaire.fr/arkolia-boucle-168-me-pour-financer-180-mw-de-projets-solaires-a-mettre-en-service-en-2027/",
-  "auteur": "F. Fassot",
-  "resume": "L’énergéticien héraultais Arkolia a bouclé le financement de son programme Kaizen, qui porte sur 180 MW de projets solaires dont la mise en service est prévue en 2027. L’enveloppe de 168 M€ associe 150 M€ de dette bancaire senior, qualifiée de prêt vert, et 18 M€ de dette […]",
-  "pub": "2026-11-24",
-  "ts": 1795512298.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "L’application Azimutis estime l’ombrage à hauteur de toit à partir d’un relevé fait au sol",
-  "lien": "https://www.lechodusolaire.fr/lapplication-azimutis-estime-lombrage-a-hauteur-de-toit-a-partir-dun-releve-fait-au-sol/",
-  "auteur": "F. Fassot",
-  "resume": "Développée en France, l’application Azimutis permet aux installateurs et aux bureaux d’études de relever l’ombrage d’un projet photovoltaïque sur site, depuis un smartphone guidé en réalité augmentée. Quand le toit est inaccessible, sa fonction de hauteur simulée estime […]",
-  "pub": "2026-11-24",
-  "ts": 1795512259.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "TCL SunPower lance en Europe une batterie à onduleur intégré pour les petits sites professionnels",
-  "lien": "https://www.lechodusolaire.fr/tcl-sunpower-lance-en-europe-une-batterie-a-onduleur-integre-pour-les-petits-sites-professionnels/",
-  "auteur": "F. Fassot",
-  "resume": "Le Chinois TCL SunPower Global a ouvert le 19 novembre les commandes en Europe de son système de stockage X5, destiné aux petits sites commerciaux, industriels et agricoles. L’armoire intègre un onduleur hybride de 50 kW assemblé et précâblé en usine, pour une capacité de base […]",
-  "pub": "2026-11-24",
-  "ts": 1795512109.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Onduleurs : les fabricants installés dans l’UE revendiquent plus du double de la capacité nécessaire à l’Union",
-  "lien": "https://www.lechodusolaire.fr/onduleurs-les-fabricants-installes-dans-lue-revendiquent-plus-du-double-de-la-capacite-necessaire-a-lunion/",
-  "auteur": "F. Fassot",
-  "resume": "Le Conseil européen de l’industrie solaire (ESMC) a lancé le 16 novembre un tableau de bord en ligne des capacités de fabrication d’onduleurs. Les producteurs installés dans l’Union européenne y déclarent environ 140 GWac de capacité nominale, pour une demande de l’UE-27 […]",
-  "pub": "2026-11-24",
-  "ts": 1795512056.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Appel d’offres PPE3 Neutre : la CRE approuve le cahier des charges et réclame un plancher de rémunération",
-  "lien": "https://www.lechodusolaire.fr/appel-doffres-ppe3-neutre-la-cre-approuve-le-cahier-des-charges-et-reclame-un-plancher-de-remuneration/",
-  "auteur": "F. Fassot",
-  "resume": "La Commission de régulation de l’énergie (CRE) a rendu un avis favorable, dans une délibération du 5 novembre, sur le cahier des charges de la première période de l’appel d’offres « PPE3 Neutre », qui porte sur 500 MW/MWc d’installations solaires, hydroélectriques et éoliennes […]",
-  "pub": "2026-11-24",
-  "ts": 1795512023.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "Allemagne : la coalition s’oriente vers le maintien du tarif d’achat des petites toitures solaires",
-  "lien": "https://www.lechodusolaire.fr/allemagne-la-coalition-soriente-vers-le-maintien-du-tarif-dachat-des-petites-toitures-solaires/",
-  "auteur": "F. Fassot",
-  "resume": "La fédération allemande de l’industrie solaire BSW-Solar salue l’entente trouvée au niveau des experts entre le SPD et l’Union (CDU/CSU), selon des indications du SPD, pour conserver la rémunération de l’électricité injectée par les nouvelles petites installations solaires sur […]",
-  "pub": "2026-11-24",
-  "ts": 1795511973.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "JinkoSolar revendique un rendement de 35,24 % pour une cellule solaire tandem pérovskite-silicium",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/jinkosolar-revendique-un-rendement-de-3524-pour-une-cellule-solaire-tandem-perovskite-silicium/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Le fabricant chinois JinkoSolar annonce avoir atteint un rendement de conversion de 35,24 % avec une cellule photovoltaïque tandem associant pérovskite et silicium. Le résultat a été certifié par l’Institut de microsystèmes et de technologies de l’information de Shanghai […]",
-  "pub": "2026-11-24",
-  "ts": 1795509000.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Les brevets sur les batteries à l’état solide dépassent ceux sur la technologie lithium-ion",
-  "lien": "https://www.pv-magazine.fr/2026/11/24/les-brevets-sur-les-batteries-a-letat-solide-depassent-ceux-sur-la-technologie-lithium-ion/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Les dépôts mondiaux de brevets sur les batteries à l’état solide ont atteint un record en 2024, dépassant pour la première fois ceux consacrés aux technologies lithium-ion. Portée notamment par Samsung SDI, la Corée du Sud prend la tête de l’innovation dans ce secteur, tandis […]",
-  "pub": "2026-11-24",
-  "ts": 1795505400.0,
-  "vu": "2026-11-24"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Transport collectif : deux approches du retrofit électrique pour décarboner les autocars",
-  "lien": "https://lenergeek.com/2026/11/24/batteries-retrofit-autocars-bacqueyrisses-retrofleet-2026/",
-  "auteur": "La Rédaction",
-  "resume": "Bacqueyrisses et Retrofleet incarnent deux visions technologiques du retrofit électrique d'autocars. Le premier mise sur des batteries haute capacité intégrées au plancher, le second sur une architecture modulaire optimisée par intelligence artificielle. Ces approches distinctes […]",
-  "pub": "2026-11-24",
-  "ts": 1795501200.0,
-  "vu": "2026-11-24"
  }
 ]
