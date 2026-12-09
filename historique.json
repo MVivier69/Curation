@@ -1,5 +1,195 @@
 [
  {
+  "source": "Futura Sciences",
+  "titre": "Une IA découvre en moins de cinq heures un monde inconnu aux confins du Système solaire",
+  "lien": "https://www.futura-sciences.com/sciences/actualites/systeme-solaire-ia-decouvre-moins-cinq-heures-monde-inconnu-confins-systeme-solaire-140024/",
+  "auteur": "Laurent Sacco, Journaliste scientifique",
+  "resume": "Près de deux siècles après la découverte de Neptune grâce aux calculs d'Urbain Le Verrier, l'intelligence artificielle pourrait ouvrir un nouveau chapitre de l'exploration du Système solaire, sans même nécessiter de nouvelles observations. C'est ce que vient de démontrer un […]",
+  "pub": "2026-12-09",
+  "ts": 1796846854.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "PV Tech",
+  "titre": "New York plans to add 3.2GW of new solar PV, 2.8GW of batteries in latest plan",
+  "lien": "https://www.pv-tech.org/new-york-plans-3-2gw-new-solar-pv-2-8gw-batteries/",
+  "auteur": "JP Casey",
+  "resume": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
+  "pub": "2026-12-09",
+  "ts": 1796835208.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Déchets de batteries : l’Union européenne ferme la voie des exportations hors OCDE",
+  "lien": "https://lenergeek.com/2026/12/09/dechets-batteries-masse-noire-export-hors-ocde-2026/",
+  "auteur": "Aurélie Giraud",
+  "resume": "Depuis le 9 décembre 2026, les recycleurs européens ne peuvent plus expédier leur « masse noire » vers des pays non membres de l’OCDE. Le changement concerne le résidu dont on extrait des métaux utilisables dans de nouvelles batteries. L’article Déchets de batteries : l’Union […]",
+  "pub": "2026-12-09",
+  "ts": 1796831252.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Innergex crée un fonds de dotation associé à une centrale agrivoltaïque",
+  "lien": "https://www.greenunivers.com/2026/12/innergex-cree-un-fonds-de-dotation-associe-a-une-centrale-agrivoltaique-440990/",
+  "auteur": "Jean-Philippe Pié",
+  "resume": "Le premier projet photovoltaïque en France du canadien Innergex sera agrivoltaïque et ce sera sur une assez grande surface. En l’occurrence 93 MW dans une centaine d’hectares près de Joux-la-Ville à 50 km d’Auxerre (Yonne). La centrale sera L’article Innergex crée un fonds de […]",
+  "pub": "2026-12-09",
+  "ts": 1796830998.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "Futura Sciences",
+  "titre": "La Nasa cartographie la bulle du Soleil : un filament trahit un possible tourbillon aux frontières du Système solaire !",
+  "lien": "https://www.futura-sciences.com/sciences/actualites/systeme-solaire-nasa-cartographie-bulle-soleil-filament-trahit-possible-tourbillon-frontieres-systeme-solaire-140033/",
+  "auteur": "Nathalie Mayer, Journaliste",
+  "resume": "Notre Système solaire flotte dans une immense bulle qui nous protège de l’espace interstellaire. Mais à quoi ressemble réellement cette bulle ? Une nouvelle mission de la Nasa vient de détecter une structure intrigante, qui pourrait confirmer l’existence d’immenses tourbillons à […]",
+  "pub": "2026-12-09",
+  "ts": 1796828736.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "[En direct d’Energaïa] L’ACBOX, un BESS assemblé en France",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-lacbox-un-bess-assemble-en-france/",
+  "auteur": "Francois Puthod",
+  "resume": "Le fabricant Nidec Conversion profite du salon Energaïa pour mettre en avant ses solutions de stockage intégrées avec l’ACBOX, une batterie assemblée en France.",
+  "pub": "2026-12-09",
+  "ts": 1796828400.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine",
+  "titre": "Germany expects renewables to supply 59% of electricity in 2026",
+  "lien": "https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2/",
+  "auteur": "Brian Publicover",
+  "resume": "The German government forecasts 314.5 TWh of renewable electricity generation in 2026, up 7.9% year over year, with solar power output expected to reach 105.6 TWh and photovoltaic installations to add 18.5 GW.",
+  "pub": "2026-12-09",
+  "ts": 1796828400.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Biocarburants contre e-fuels : l’Europe divise les filières énergétiques avec l’échéance de 2035",
+  "lien": "https://lenergeek.com/2026/12/09/biocarburants-efuels-2035-transition-energetique/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Les biocarburants et les carburants de synthèse participent tous deux aux objectifs européens de développement des énergies renouvelables. Pourtant, le projet de compromis sur les moteurs thermiques après 2035 privilégierait les seconds. Une distinction contestée par six États […]",
+  "pub": "2026-12-09",
+  "ts": 1796828400.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "[En direct d’Energaïa] Voltec présente un module photovoltaïque cadré de seulement 7,5 kg",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-voltec-presente-un-module-photovoltaique-cadre-de-seulement-75-kg/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "Voltec Solar se positionne sur le marché des panneaux photovoltaïques légers destinés aux toitures industrielles à faible portance. Présenté au salon Energaïa, son nouveau module Be Light de 7,5 kg mise sur un format compact et une conception bifaciale pour optimiser […]",
+  "pub": "2026-12-09",
+  "ts": 1796821200.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "Actu-Environnement",
+  "titre": "Photovoltaïque et biodiversité : Ademe, OFB et syndicats professionnels proposent une boîte à outils",
+  "lien": "https://www.actu-environnement.com/ae/news/biodivoltaique-photovoltaique-biodiversite-protocoles-ofb-ademe-48907.php4",
+  "auteur": "",
+  "resume": "Une boîte à outils pour concilier développement du photovoltaïque et préservation de la biodiversité. Telle est la promesse affichée par l'Office français de la biodiversité (OFB), l'Agence de la transition écologique (Ademe), Enerplan et le Syndi...",
+  "pub": "2026-12-09",
+  "ts": 1796815849.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "[En direct d’Energaïa] Dualsun présente un module photovoltaïque résidentiel résistant aux grêlons de 5 cm",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-dualsun-presente-un-module-photovoltaique-residentiel-resistant-aux-grelons-de-5-cm/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "À l'occasion du salon Energaïa, Dualsun a dévoilé l'Azur RG5, un module photovoltaïque résidentiel de 500 Wc doté d'un verre renforcé pour résister aux impacts de grêlons de 5 cm. Le fabricant français entend ainsi répondre aux nouvelles exigences de résistance à la grêle […]",
+  "pub": "2026-12-09",
+  "ts": 1796812200.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "[En direct d’Energaïa] Raccordement gagnant avec Glint Grid",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-raccordement-gagnant-avec-glint-grid/",
+  "auteur": "Francois Puthod",
+  "resume": "Grâce au logiciel de Glint Solar, les développeurs de projets solaires et de stockage peuvent analyser eux-mêmes les flux de puissance sur les réseaux moyenne et haute tension en France avant de déposer une demande de raccordement.",
+  "pub": "2026-12-09",
+  "ts": 1796810400.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "pv magazine France vous donne rendez-vous sur le salon Energaia qui ouvre ses portes à Montpellier",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/pv-magazine-france-vous-donne-rendez-vous-sur-le-salon-energaia-qui-ouvre-ses-portes-a-montpellier/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "À Montpellier, le salon Energaia réunit cette année plus de 560 exposants autour des enjeux de la transition énergétique. Cette 20e édition se tient dans un contexte marqué par les défis de l’intégration des renouvelables, du stockage et de l’évolution des réseaux. L’équipe de […]",
+  "pub": "2026-12-09",
+  "ts": 1796808600.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Avis de marchés publics dans le PV en France",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/avis-de-marches-publics-dans-le-pv-en-france-150/",
+  "auteur": "Francois Puthod",
+  "resume": "Retrouvez chaque semaine dans pv magazine les appels d’offres publiés relatifs aux projets photovoltaïques en France.",
+  "pub": "2026-12-09",
+  "ts": 1796806800.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Cinq entreprises chinoises envoient des cellules et modules PV à pérovskite en orbite pour des essais de longue durée",
+  "lien": "https://www.pv-magazine.fr/2026/12/09/cinq-entreprises-chinoises-envoient-des-cellules-et-modules-pv-a-perovskite-en-orbite-pour-des-essais-de-longue-duree/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "Cinq entreprises chinoises ont envoyé des cellules et modules photovoltaïques à pérovskite en orbite terrestre basse afin d'évaluer leur résistance aux conditions spatiales sur une période d'un an. Les essais portent sur différentes architectures de cellules, des technologies […]",
+  "pub": "2026-12-09",
+  "ts": 1796801400.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Albioma rejoint TLS sur le permis de recherches géothermiques Cœur Martinique",
+  "lien": "https://lenergeek.com/2026/12/09/geothermie-permis-coeur-martinique-albioma-tls-2026/",
+  "auteur": "Paolo Garoscio",
+  "resume": "Un arrêté publié le 8 décembre autorise Albioma à remplacer Storengy aux côtés de TLS Geothermics. Le titre concerne 133,3 km² et reste au stade de l’exploration. L’article Albioma rejoint TLS sur le permis de recherches géothermiques Cœur Martinique est apparu en premier sur […]",
+  "pub": "2026-12-09",
+  "ts": 1796798790.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Rendre les batteries lithium-ion plus rapides et plus efficaces grâce aux réseaux de graphène poreux",
+  "lien": "https://www.enerzine.com/rendre-les-batteries-lithium-ion-plus-rapides-et-plus-efficaces-grace-aux-reseaux-de-graphene-poreux/200745-2026-12",
+  "auteur": "La rédaction",
+  "resume": "Concevoir des batteries lithium-ion plus efficaces et plus durables constitue un défi pour les chercheurs, car l’ajout de masse supplémentaire aux batteries limite la vitesse à laquelle l’électricité et les ions lithium peuvent se déplacer. Pour surmonter ce défi, une équipe de […]",
+  "pub": "2026-12-09",
+  "ts": 1796797800.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "CleanTechnica",
+  "titre": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+  "lien": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+  "auteur": "Tina Casey",
+  "resume": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners.",
+  "pub": "2026-12-09",
+  "ts": 1796780379.0,
+  "vu": "2026-12-09"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Production et stockage : la CRE soutient le raccordement des sites hybrides de moins de 25 MW",
+  "lien": "https://lenergeek.com/2026/12/08/cre-raccordement-hybride-production-stockage-25-mw-decembre-2026/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Un projet d’arrêté permettrait à des installations associant production d’électricité et stockage de demander un raccordement au réseau de distribution en haute tension A. L’injection resterait limitée à 17 MW. L’article Production et stockage : la CRE soutient le raccordement […]",
+  "pub": "2026-12-08",
+  "ts": 1796769837.0,
+  "vu": "2026-12-09"
+ },
+ {
   "source": "pv magazine France",
   "titre": "Une solution de crédit-bail pour aider les TPE-PME à se solariser",
   "lien": "https://www.pv-magazine.fr/2026/12/08/une-solution-de-credit-bail-pour-aider-les-tpe-pme-a-se-solariser/",
@@ -1638,55 +1828,5 @@
   "pub": "2026-11-29",
   "ts": 1795932600.0,
   "vu": "2026-11-29"
- },
- {
-  "source": "pv magazine",
-  "titre": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
-  "lien": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
-  "auteur": "Emiliano Bellini",
-  "resume": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery energy storage, it can strengthen energy reliability, economic […]",
-  "pub": "2026-11-28",
-  "ts": 1795863480.0,
-  "vu": "2026-11-28"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "À EnerGaïa, EcoFlow présente OCEAN 2 : une plateforme, trois architectures de secours",
-  "lien": "https://www.lechodusolaire.fr/a-energaia-ecoflow-presente-ocean-2-une-plateforme-trois-architectures-de-secours/",
-  "auteur": "Frédéric Fassot",
-  "resume": "Du secours de toute la maison au couplage AC d’une installation existante, la série OCEAN 2 et sa nouvelle batterie de 8 kWh couvrent les principaux scénarios du résidentiel. À découvrir les 9 et 10 décembre à Montpellier, Hall A4, stand C10. Le stockage résidentiel s’accélère […]",
-  "pub": "2026-11-28",
-  "ts": 1795858711.0,
-  "vu": "2026-11-27"
- },
- {
-  "source": "L'Écho du Solaire",
-  "titre": "TSUN à EnerGaïa 2026 : micro-onduleurs et stockage résidentiel AC-couplé",
-  "lien": "https://www.lechodusolaire.fr/tsun-a-energaia-2026-micro-onduleurs-et-stockage-residentiel-ac-couple/",
-  "auteur": "Frédéric Fassot",
-  "resume": "Les 9 et 10 décembre à Montpellier, TSUN présentera ses micro-onduleurs et sa gamme PowerTrunk de stockage résidentiel AC-couplé, avec notamment les MAU5000 2.0, MAU8000 et MAU10000. Le marché européen du photovoltaïque résidentiel évolue : particuliers et installateurs […]",
-  "pub": "2026-11-28",
-  "ts": 1795850244.0,
-  "vu": "2026-11-28"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "Les Australiens ont installé tellement de panneaux solaires que, depuis juillet 2026, certains foyers bénéficient de trois heures d'électricité gratuite par jour",
-  "lien": "https://www.futura-sciences.com/tech/actualites/panneaux-solaires-australiens-ont-installe-tellement-panneaux-solaires-que-depuis-juillet-2026-certains-foyers-beneficient-trois-heures-electricite-gratuite-jour-139605/",
-  "auteur": "Cécile Breton, Journaliste",
-  "resume": "Et si l'abondance d'énergie solaire permettait de ne plus payer son électricité à certains moments de la journée ? En Australie, un nouveau dispositif gouvernemental entend tirer parti du succès des énergies renouvelables. Mais derrière cette promesse particulièrement séduisante […]",
-  "pub": "2026-11-28",
-  "ts": 1795842239.0,
-  "vu": "2026-11-28"
- },
- {
-  "source": "Transitions & Énergies",
-  "titre": "Le voyageur clandestin : à la découverte de cette bactérie qui circule dans les réseaux de gaz",
-  "lien": "https://www.transitionsenergies.com/voyageur-clandestin-bacterie-circule-reseaux-gaz/",
-  "auteur": "La rédaction",
-  "resume": "Avant d’atteindre nos foyers, le gaz naturel transite par des millions de kilomètres de conduites et d’immenses stockages souterrains. Ces milieux extrêmes abritent une flore microbienne qui peut se nourrir de gaz. Grâce à un dispositif de prélèvement sous haute pression, nous […]",
-  "pub": "2026-11-28",
-  "ts": 1795833228.0,
-  "vu": "2026-11-28"
  }
 ]
