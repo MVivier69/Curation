@@ -1,5 +1,205 @@
 [
  {
+  "source": "CleanTechnica",
+  "titre": "EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It",
+  "lien": "https://cleantechnica.com/2026/12/14/eu-uk-tca-rules-of-origin-europe-cannot-build-a-battery-industry-while-weakening-the-rules-designed-to-support-it/",
+  "auteur": "Transport & Environment (T&E)",
+  "resume": "A joint letter from T&E, European Metals, and Cefic calls for no further delays to the EU–UK TCA rules of origin for EVs and batteries. Europe’s battery materials producers committed substantial capital to European production capacity, responding to the EU’s ambition to build a […]",
+  "pub": "2026-12-15",
+  "ts": 1797295215.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Hydrogène renouvelable, Messer investit dans quatre sites de Lhyfe et s’engage à acheter pendant dix ans",
+  "lien": "https://lenergeek.com/2026/12/14/lhyfe-messer-quatre-sites-accord-hydrogene-decembre-2026/",
+  "auteur": "Paolo Garoscio",
+  "resume": "L’opération finalisée le 10 décembre associe une prise de participation de 30 % et un contrat de fourniture. Lhyfe reste l’exploitant des quatre sites et a revu à la baisse sa prévision de ventes pour 2026. L’article Hydrogène renouvelable, Messer investit dans quatre sites de […]",
+  "pub": "2026-12-14",
+  "ts": 1797284959.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Budget : Matignon résilie les contrats « S6-S10 », épargne les « S21 », réhausse le Fonds chaleur",
+  "lien": "https://www.greenunivers.com/2026/12/budget-matignon-epargne-les-contrats-s21-resilie-les-s6-s10-rehausse-le-fonds-chaleur-441648/",
+  "auteur": "Paul Messad",
+  "resume": "Le gouvernement a enteriné ce jour la première partie du projet de loi de Finances (PLF) pour 2027 consacrée aux « recettes ». Il a engagé dans le même temps sa responsabilité sur la seconde partie concernant les « dépenses ». L’examen des motions de censure est prévu mercredi […]",
+  "pub": "2026-12-14",
+  "ts": 1797266538.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Futura Sciences",
+  "titre": "Depuis plus d’un siècle, Jupiter rapproche un courant de débris vers la Terre : c’est l’une des raisons pour lesquelles nos nuits de décembre sont de plus en plus spectaculaires",
+  "lien": "https://www.futura-sciences.com/sciences/actualites/geminides-depuis-plus-siecle-jupiter-rapproche-courant-debris-vers-terre-cest-raisons-lesquelles-nos-nuits-decembre-sont-plus-plus-spectaculaires-140184/",
+  "auteur": "Hugo Ruher, Journaliste scientifique",
+  "resume": "De par sa taille impressionnante, Jupiter a une influence considérable sur notre Système Solaire. La géante gazeuse aurait même un pouvoir inattendu : favoriser l’apparition d’étoiles filantes sur Terre. Un phénomène qui révèle les mécanismes gravitationnels complexes qui se […]",
+  "pub": "2026-12-14",
+  "ts": 1797264475.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Incendie mortel dans une usine d’onduleurs chinoise",
+  "lien": "https://www.pv-magazine.fr/2026/12/14/incendie-mortel-dans-une-usine-donduleurs-chinoise/",
+  "auteur": "Francois Puthod",
+  "resume": "Un incendie, survenu dans une usine de fabrication d’onduleurs de la société Deye ainsi que dans une usine d’emballage adjacente, dans l’est de la Chine, a fait trois morts et 33 blessés. Le fabricant chinois d’onduleurs est actuellement en train d’évaluer les répercussions sur […]",
+  "pub": "2026-12-14",
+  "ts": 1797263700.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Enerplan",
+  "titre": "Nouvelle rubrique sur le site SOCOL : Chaleur solaire et Industrie",
+  "lien": "https://www.enerplan.asso.fr/nouvelle-rubrique-sur-le-site-socol-chaleur-solaire-et-industrie/",
+  "auteur": "Marlène CHALVIN",
+  "resume": "",
+  "pub": "2026-12-14",
+  "ts": 1797262477.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "NW souscrit un emprunt de 225 M€ pour ses batteries",
+  "lien": "https://www.greenunivers.com/2026/12/nw-souscrit-un-emprunt-de-225-me-pour-ses-batteries-441578/",
+  "auteur": "Jean-Philippe Pié",
+  "resume": "NW boucle un financement de projets de 225 M€ fournis par le groupe Crédit Agricole* et par BPCE Energéco. Il porte sur la mise en service de 400 batteries d’un peu plus de 1 MW chacune, en l’occurrence 200 en France et autant en Finlande. Ces batteries baptisées JBox […]",
+  "pub": "2026-12-14",
+  "ts": 1797261824.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Engie vend 30% de Storengy pour financer son réseau électrique britannique",
+  "lien": "https://www.greenunivers.com/2026/12/engie-vend-30-de-storengy-pour-financer-son-reseau-electrique-britannique-441561/",
+  "auteur": "Thomas Blosseville",
+  "resume": "Engie officialise la cession d’une partie de sa filiale Storengy France à la Caisse des Dépôts. L’opération évoquée en septembre portera finalement sur 30% des activités françaises de la filiale spécialisée dans le stockage souterrain de gaz naturel, qui L’article Engie vend 30% […]",
+  "pub": "2026-12-14",
+  "ts": 1797258770.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Actu-Environnement",
+  "titre": "Hybridation : la CRE valide la hausse du seuil de raccordement à 25 MW et demande l'étude d'autres extensions",
+  "lien": "https://www.actu-environnement.com/ae/news/cre-hybridation-raccordement-25mw-hta-48924.php4",
+  "auteur": "",
+  "resume": "Sans surprise, la Commission de régulation de l'énergie (CRE) est favorable au projet d'arrêté permettant le raccordement dérogatoire des installations hybrides, comprenant production et stockage, jusqu'à 25 mégawatts sur le réseau de distribution...",
+  "pub": "2026-12-14",
+  "ts": 1797258744.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Harmony Energies met en service un nouveau BESS de 100 MW / 200 MWh en France",
+  "lien": "https://www.pv-magazine.fr/2026/12/14/harmony-energies-met-en-service-un-nouveau-bess-de-100-mw-200-mwh-en-france/",
+  "auteur": "Marie Beyer",
+  "resume": "La filiale du producteur d'électricité suisse a mis sous tension son site de stockage de Foriaux, en Normandie. C'est le deuxième projet à grande échelle de l'opérateur en France.",
+  "pub": "2026-12-14",
+  "ts": 1797256800.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Actu-Environnement",
+  "titre": "Comment les ICPE doivent s'adapter aux nouvelles règles d'épandage",
+  "lien": "https://www.actu-environnement.com/ae/news/icpe-epandage-socle-commun-mfsc-48923.php4",
+  "auteur": "",
+  "resume": "Un nouveau texte d'application du « socle commun » des matières fertilisantes et supports de culture (MFSC) est paru au Journal officiel du 13 décembre. Cet arrêté du 8 décembre précise comment les installations classées pour la protection de l'en...",
+  "pub": "2026-12-14",
+  "ts": 1797255031.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Actu-Environnement",
+  "titre": "Règlement sur la tarification réseau : le Conseil veut préserver la subsidiarité",
+  "lien": "https://www.actu-environnement.com/ae/news/reglement-tarification-reseaux-electriques-conseil-ue-48922.php4",
+  "auteur": "",
+  "resume": "Les ministres européens de l'énergie ont arrêté, le 10 décembre, leur position sur la proposition de règlement sur les redevances de réseaux électriques, présentée par la Commission européenne en mars dernier dans l'objectif de réduire les facture...",
+  "pub": "2026-12-14",
+  "ts": 1797254799.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Le Groupe Silicéo rachète Solengie",
+  "lien": "https://www.pv-magazine.fr/2026/12/14/le-groupe-siliceo-rachete-solengie/",
+  "auteur": "Francois Puthod",
+  "resume": "Le Groupe Silicéo renforce son maillage dans le Grand Ouest avec l’acquisition de l’installateur photovoltaïque Solengie.",
+  "pub": "2026-12-14",
+  "ts": 1797253200.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "pv magazine",
+  "titre": "US government opens tariff probes into imported batteries, energy storage systems",
+  "lien": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems/",
+  "auteur": "Emiliano Bellini",
+  "resume": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027.",
+  "pub": "2026-12-14",
+  "ts": 1797250203.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "Energy-Storage.news",
+  "titre": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+  "lien": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+  "auteur": "Shreeyashi Ojha",
+  "resume": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
+  "pub": "2026-12-14",
+  "ts": 1797249066.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "L’échelonnement des arrêts des centrales au menu du CSE",
+  "lien": "https://www.greenunivers.com/2026/12/lechelonnement-des-arrets-des-centrales-au-menu-du-cse-441515/",
+  "auteur": "GreenUnivers",
+  "resume": "De nouveaux textes s’ajoutent pour examen au Conseil supérieur de l’énergie du 17 décembre prochain. Le plus attendu relève des échelonnements d’arrêts de centrales solaires et éoliennes pour la gestion des prix négatifs de l’électricité. RTE alerte L’article L’échelonnement des […]",
+  "pub": "2026-12-14",
+  "ts": 1797248960.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Engie prévoit de céder 30 % de Storengy France à la Caisse des Dépôts",
+  "lien": "https://lenergeek.com/2026/12/14/engie-storengy-france-caisse-des-depots-stockage-gaz-14-decembre-2026/",
+  "auteur": "Aurélie Giraud",
+  "resume": "L’accord annoncé le 14 décembre doit faire entrer la Caisse des Dépôts au capital du premier opérateur français de stockage souterrain de gaz. Engie conserverait le contrôle et prévoit de réduire sa dette nette de 1,3 milliard d’euros. L’article Engie prévoit de céder 30 % de […]",
+  "pub": "2026-12-14",
+  "ts": 1797241559.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Batteries stationnaires, l’UE maintient le papier pour les consignes de sécurité des particuliers",
+  "lien": "https://lenergeek.com/2026/12/14/batteries-stationnaires-notices-numeriques-papier-pe-cons-52-26/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Le Conseil a approuvé un règlement qui autorise les notices numériques pour le stockage stationnaire. Les fabricants devront toutefois fournir d’emblée les consignes de sécurité sur papier pour les équipements que des particuliers sont susceptibles d’utiliser. L’article […]",
+  "pub": "2026-12-14",
+  "ts": 1797238140.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "GreenYellow entame deux nouveaux projets de solarisation aux Açores",
+  "lien": "https://www.pv-magazine.fr/2026/12/14/greenyellow-entame-deux-nouveaux-projets-de-solarisation-aux-acores/",
+  "auteur": "Francois Puthod",
+  "resume": "Le producteur français poursuit le développement de ses activités au Portugal avec deux nouveaux projets photovoltaïques dans l'archipel des Açores.",
+  "pub": "2026-12-14",
+  "ts": 1797235200.0,
+  "vu": "2026-12-15"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Chauffage solaire combiné : le bonus CEE arrive à échéance le 31 décembre",
+  "lien": "https://lenergeek.com/2026/12/14/chauffage-solaire-coup-de-pouce-decembre/",
+  "auteur": "La Rédaction",
+  "resume": "Pour remplacer une chaudière au fioul ou au gaz, le bonus CEE du solaire combiné vise les travaux engagés avant le 1er janvier 2027, sans appoint fossile. L’article Chauffage solaire combiné : le bonus CEE arrive à échéance le 31 décembre est apparu en premier sur L'EnerGeek .",
+  "pub": "2026-12-14",
+  "ts": 1797231804.0,
+  "vu": "2026-12-15"
+ },
+ {
   "source": "L'EnerGeek",
   "titre": "Contrats d’énergies renouvelables : Roland Lescure vise un milliard d’euros d’économies",
   "lien": "https://lenergeek.com/2026/12/13/contrats-energies-renouvelables-1-milliard-economies-roland-lescure/",
@@ -1178,375 +1378,5 @@
   "pub": "2026-12-05",
   "ts": 1796428920.0,
   "vu": "2026-12-05"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
-  "lien": "https://lenergeek.com/2026/12/04/royaume-uni-stockage-longue-duree-ofgem-2026/",
-  "auteur": "Jean-Baptiste Giraud",
-  "resume": "Le 4 décembre 2026, Ofgem a retenu seize projets britanniques de stockage de longue durée. Derrière les 7,645 GW annoncés, l’eau devrait fournir près des deux tiers de l’énergie restituable. Les décisions d’investissement, elles, restent à prendre. L’article Stockage électrique […]",
-  "pub": "2026-12-04",
-  "ts": 1796423804.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
-  "lien": "https://lenergeek.com/2026/12/04/francois-hollande-lci-nucleaire-renouvelables-electrifier-usages/",
-  "auteur": "Paolo Garoscio",
-  "resume": "Sur LCI le 4 décembre 2026, François Hollande défend le nucléaire et les renouvelables. Il veut électrifier davantage les usages et maîtriser les prix. L’article Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages est apparu en […]",
-  "pub": "2026-12-04",
-  "ts": 1796404978.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Eolien en mer : la révision des tarifs souhaitée par EDF fait des envieux",
-  "lien": "https://www.greenunivers.com/2026/12/eolien-en-mer-la-revision-des-tarifs-souhaitee-par-edf-fait-des-envieux-440647/",
-  "auteur": "GreenUnivers",
-  "resume": "Mise à jour le 04/12/2026 : dépôt d’un nouvel amendement par le sénateur Michel Canévet*Pourquoi s’arrêter en si bon chemin ? Le gouvernement a déposé un amendement au projet de loi de Finances pour 2027 ouvrant la voie à la renégociation des tarifs obtenus par les parcs éoliens […]",
-  "pub": "2026-12-04",
-  "ts": 1796401857.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "Batiactu",
-  "titre": "Révisions de contrats solaires : la filière en appelle au président de la République",
-  "lien": "https://www.batiactu.com/edito/revisions-contrats-solaires-filiere-appelle-au-president-76047.php",
-  "auteur": "Batiactu",
-  "resume": "CRITIQUE. La filière solaire hausse le ton et en appelle directement à Emmanuel Macron. Soutenues notamment par le Medef et la Capeb, plusieurs organisations professionnelles demandent l'abandon des dispositions du projet de loi de finances pour 2027 menaçant certains contrats […]",
-  "pub": "2026-12-04",
-  "ts": 1796398905.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Valeco prépare une première grosse batterie, de trois heures",
-  "lien": "https://www.greenunivers.com/2026/12/valeco-prepare-une-premiere-grosse-batterie-de-trois-heures-440673/",
-  "auteur": "Jacopo Landi",
-  "resume": "Le développeur-producteur Valeco, filiale française de l’énergéticien allemand EnBW, compte prendre en 2027 la décision finale d’investissement pour sa première grande batterie en stand alone. Il s’agit d’un projet de L’article Valeco prépare une première grosse batterie, de […]",
-  "pub": "2026-12-04",
-  "ts": 1796397788.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Tarifs S06-S10 : les producteurs d’énergie, les agriculteurs et le secteur bancaire dénoncent un passage en force",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/tarifs-s06-s10-les-producteurs-denergie-les-agriculteurs-et-le-secteur-bancaire-denoncent-un-passage-en-force/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "La perspective de résilier 222 000 contrats photovoltaïques signés entre 2006 et 2010 suscite une forte mobilisation. À travers pétitions et lettres ouvertes, les acteurs du secteur fustigent une rupture de confiance et alertent sur les conséquences économiques d'une telle […]",
-  "pub": "2026-12-04",
-  "ts": 1796396400.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "Enerzine",
-  "titre": "Batteries lithium et centres de tri : face au feu, la première intervention repose sur vos équipes",
-  "lien": "https://www.enerzine.com/batteries-lithium-incendie-centre-de-tri-premiere-intervention/201981-2026-12",
-  "auteur": "La rédaction",
-  "resume": "Batteries au lithium jetées avec les déchets, broyeurs, fortes chaleurs : en 2025, les incendies dans les centres de gestion des déchets non dangereux ont bondi de 55 %, et l’État a contrôlé plus de 1 200 sites en une seule semaine de septembre 2026. Les équipements comptent […]",
-  "pub": "2026-12-04",
-  "ts": 1796394000.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "fin-obligation-achat.fr : préparer la fin du tarif d’achat solaire",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/fin-obligation-achat-fr-preparer-la-fin-du-tarif-dachat-solaire/",
-  "auteur": "Francois Puthod",
-  "resume": "POwR Group et Symphonics mettent en ligne une plateforme pour aider les particuliers et les professionnels à se préparer à la fin de l’obligation d’achat dont bénéficient leurs installations photovoltaïques.",
-  "pub": "2026-12-04",
-  "ts": 1796392800.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine",
-  "titre": "South Korea to fund grid storage and solar in 2027 climate budget",
-  "lien": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
-  "auteur": "Brian Publicover",
-  "resume": "The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar villages.",
-  "pub": "2026-12-04",
-  "ts": 1796391900.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Le stockage par batterie n’est pas un marché, c’en sont quatre",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/le-stockage-par-batterie-nest-pas-un-marche-cen-sont-quatre/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Le stockage se raconte en gigawatts annoncés. Sur le terrain, c'est le point de raccordement qui décide de tout. Maxime Courtaigne découpe le marché en quatre segments, dont un qui sort du lot sans être premier nulle part.",
-  "pub": "2026-12-04",
-  "ts": 1796389200.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Transition énergétique : les milliardaires comptent sur les États pour financer les grandes ruptures technologiques",
-  "lien": "https://lenergeek.com/2026/12/04/transition-energetique-milliardaires-financement-public/",
-  "auteur": "Aurélie Giraud",
-  "resume": "Les technologies du climat et de l’énergie figurent parmi les innovations auxquelles les milliardaires interrogés par UBS en 2026 attribuent un fort potentiel de transformation de la société. Mais ils s’attendent surtout à ce que les pouvoirs publics financent les projets les […]",
-  "pub": "2026-12-04",
-  "ts": 1796389200.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "L’agenda de la transition énergétique",
-  "lien": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-286-440634/",
-  "auteur": "GreenUnivers",
-  "resume": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique […]",
-  "pub": "2026-12-04",
-  "ts": 1796381054.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Tarif d’achat hydro « H16 » et chaudières industrielles « hybrides » au programme du CSE",
-  "lien": "https://www.greenunivers.com/2026/12/tarif-dachat-hydro-h16-et-chaudieres-industrielles-hybrides-au-programme-du-cse-440606/",
-  "auteur": "GreenUnivers",
-  "resume": "Cinq textes figurent pour le moment au programme de la séance du Conseil supérieur de l’énergie (CSE) le 17 décembre. Un projet d’arrêté met fin au complément de rémunération dit H16 pour la petite hydroélectricité institué en 2016. L’autorisation européenne pour cette aide […]",
-  "pub": "2026-12-04",
-  "ts": 1796380759.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Photovoltaïque : quels producteurs doivent transmettre leurs comptes à la CRE d’ici le 11 janvier ?",
-  "lien": "https://lenergeek.com/2026/12/04/cre-collecte-photovoltaique-300-kwc-eureca-2026/",
-  "auteur": "Paolo Garoscio",
-  "resume": "La Commission de régulation de l’énergie a lancé le 2 décembre 2026 une collecte de données économiques auprès de plusieurs milliers de producteurs solaires. Encore faut-il savoir quelles installations sont concernées et ce que le régulateur attend de leurs exploitants […]",
-  "pub": "2026-12-04",
-  "ts": 1796380525.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Révolution Énergétique",
-  "titre": "Tout sur le contrat de gaz naturel en 2027 : sécurité tarifaire, biométhane et transition énergétique",
-  "lien": "https://www.revolution-energetique.com/actus/tout-sur-le-contrat-de-gaz-naturel-en-2027-securite-tarifaire-biomethane-et-transition-energetique/",
-  "auteur": "Contenu sponsorisé",
-  "resume": "Depuis la disparition des tarifs réglementés en 2023, les particuliers doivent composer avec un marché du gaz sensible aux fluctuations européennes. En 2027, choisir son […] L’article Tout sur le contrat de gaz naturel en 2027 : sécurité tarifaire, biométhane et transition […]",
-  "pub": "2026-12-04",
-  "ts": 1796378431.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "À Sauve, le solaire citoyen brille",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/a-sauve-le-solaire-citoyen-brille/",
-  "auteur": "Francois Puthod",
-  "resume": "Le 27 novembre, une centrale photovoltaïque en toiture de 95 kWc a été mise en service par la coopérative citoyenne ACTTE, à Sauve (Gard). Produisant environ 130 MWh d'électricité verte par an, elle servira à alimenter une opération d’autoconsommation collective.",
-  "pub": "2026-12-04",
-  "ts": 1796378400.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "En Allemagne, la coalition s’accorde sur le soutien au solaire et la réforme des raccordements au réseau",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/en-allemagne-la-coalition-saccorde-sur-le-soutien-au-solaire-et-la-reforme-des-raccordements-au-reseau/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Après plusieurs mois d’incertitude, la coalition allemande s’accorde sur une réforme du soutien au solaire et des règles de raccordement au réseau. Si les tarifs garantis sont maintenus temporairement pour les petites installations, les nouvelles dispositions visent à mieux […]",
-  "pub": "2026-12-04",
-  "ts": 1796374800.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "États-Unis : les prix des modules solaires dépassent 0,40 $/W sous l’effet de la section 232",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/etats-unis-les-prix-des-modules-solaires-depassent-040-w-sous-leffet-de-la-section-232/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Les nouvelles mesures commerciales américaines, les déséquilibres mondiaux entre l’offre et la demande et les exigences de contenu local redessinent le marché photovoltaïque. Selon Intertek CEA, les prix devraient rester sous pression jusqu’en 2029, malgré une surcapacité […]",
-  "pub": "2026-12-04",
-  "ts": 1796373000.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Akuo inaugure sa première centrale de stockage par batteries en France continentale",
-  "lien": "https://www.pv-magazine.fr/2026/12/04/akuo-inaugure-sa-premiere-centrale-de-stockage-par-batteries-en-france-continentale/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Le producteur français d’énergies renouvelables Akuo a inauguré Annet Stockage, une centrale de batteries de 17 MW et 60 MWh située en Seine-et-Marne. Composée de 12 conteneurs lithium-ion, elle constitue le premier projet de stockage d’Akuo en France hexagonale dont la […]",
-  "pub": "2026-12-04",
-  "ts": 1796369400.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "Acide hyaluronique : cet ingrédient star des crèmes aurait un effet inattendu quand on le boit",
-  "lien": "https://www.futura-sciences.com/sante/actualites/beaute-acide-hyaluronique-cet-ingredient-star-cremes-aurait-effet-inattendu-on-boit-139743/",
-  "auteur": "Annabelle Iglesias, Journaliste web",
-  "resume": "De nombreuses marques de cosmétiques intègrent cet ingrédient dans leurs soins pour le visage. Mais ses bienfaits ne s’arrêteraient pas à la peau. Son potentiel pour améliorer la santé a été démontré dans une étude récente, à condition qu’il soit ingéré quotidiennement.",
-  "pub": "2026-12-04",
-  "ts": 1796358737.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Prix des panneaux solaires au Québec : ce que les fourchettes ne disent jamais",
-  "lien": "https://lenergeek.com/2026/12/04/prix-des-panneaux-solaires-au-quebec-ce-que-les-fourchettes-ne-disent-jamais/",
-  "auteur": "La Rédaction",
-  "resume": "Demandez trois soumissions pour le même toit et vous obtiendrez trois montants séparés par plusieurs milliers de dollars. Le prix des panneaux solaires au Québec se situe généralement entre 2 ... L’article Prix des panneaux solaires au Québec : ce que les fourchettes ne disent […]",
-  "pub": "2026-12-04",
-  "ts": 1796353245.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Transitions & Énergies",
-  "titre": "Tribune : La stratégie opérationnelle des grands opérateurs Oil & Gas impactée par une transition fragmentée",
-  "lien": "https://www.transitionsenergies.com/tribune-strategie-grands-operateurs-oil-gas-impactee-transition-fragmentee/",
-  "auteur": "La rédaction",
-  "resume": "Deux grands modèles industriels se dessinent pour les grandes compagnies pétrolières et gazières : l’un, centré sur la discipline financière et la robustesse du cœur hydrocarbone ; l’autre, fondé sur une diversification accélérée vers l’électricité, les renouvelables et les […]",
-  "pub": "2026-12-03",
-  "ts": 1796340905.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Sans nouveaux EPR, comment passer les pointes d’hiver ?",
-  "lien": "https://lenergeek.com/2026/12/03/lfi-nucleaire-epr2-pointe-hivernale-reseau-electrique/",
-  "auteur": "Jean-Baptiste Giraud",
-  "resume": "La France insoumise propose d’arrêter le programme EPR2 et de fermer progressivement les réacteurs existants. Pour évaluer ce calendrier, il faut regarder la puissance disponible lors d’une soirée froide, pas seulement l’électricité produite sur l’année. L’article Sans nouveaux […]",
-  "pub": "2026-12-03",
-  "ts": 1796337535.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Lire notre dossier d'actu \"Présidentielle 2027 : l'environnement en campagne\"",
-  "lien": "https://www.actu-environnement.com/dossier-actu/dossier-actu-presidentielle-136",
-  "auteur": "",
-  "resume": "Électrification, nucléaire ou renouvelables, factures d'énergie, financement de l'eau, rénovation des logements, normes environnementales : à quelques mois de la présidentielle, fédérations, associations et experts interpellent les candidats. Si l...",
-  "pub": "2026-12-03",
-  "ts": 1796323231.0,
-  "vu": "2026-11-27"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Appel de Saint-Martin : 34 acteurs unis contre les reculs du Gouvernement",
-  "lien": "https://www.actu-environnement.com/ae/news/appel-saint-martin-coalition-transition-energetique-48886.php4",
-  "auteur": "",
-  "resume": "Pour la première fois, 34 organisations – collectivités, filières, bailleurs, consommateurs et ONG – font front commun. Avec l'« Appel de Saint-Martin », elles exigent du Gouvernement qu'il cesse de détricoter la transition énergétique.",
-  "pub": "2026-12-03",
-  "ts": 1796318024.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "RGreen amorce son virage vers la demande d’électricité en France",
-  "lien": "https://www.greenunivers.com/2026/12/rgreen-amorce-son-virage-vers-la-demande-delectricite-en-france-440542/",
-  "auteur": "Paul Messad",
-  "resume": "« Ce qui est important en France, c’est d’investir massivement dans l’électrification des usages ». Ce sont les mots de Nicolas Rochon, président-fondateur de RGreen Invest lors d’une conférence de presse ce jeudi. Face au tarissement des aides publiques aux renouvelables et aux […]",
-  "pub": "2026-12-03",
-  "ts": 1796316648.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Batiactu",
-  "titre": "Contrat S21 : la CRE se penche sur l'efficacité économique du soutien au photovoltaïque",
-  "lien": "https://www.batiactu.com/edito/contrats-s21-cre-se-penche-sur-efficacite-economique-76032.php",
-  "auteur": "Batiactu",
-  "resume": "SOLAIRE. La Commission de régulation de l'énergie (CRE) lance une collecte de données autour de certaines installations photovoltaïques afin d'en évaluer la rentabilité au regard des dispositifs de soutien dont elles bénéficient.",
-  "pub": "2026-12-03",
-  "ts": 1796315639.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "CleanTechnica",
-  "titre": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
-  "lien": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
-  "auteur": "Michael Barnard",
-  "resume": "The first UK battery-swapping hubs from Octopus Energy and CATL’s Swaptopus venture are planned for 2027. Swapping a depleted pack for a charged one in minutes is the obvious attraction. The larger proposition is that freight operators could buy the truck and purchase battery […]",
-  "pub": "2026-12-03",
-  "ts": 1796309393.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Gaz renouvelables : où GRDF et GreenAlp vont-ils renforcer leurs réseaux ?",
-  "lien": "https://lenergeek.com/2026/12/03/gaz-renouvelables-grdf-greenalp-renforcements-2027-2028/",
-  "auteur": "Paolo Garoscio",
-  "resume": "La CRE a validé seize renforcements des réseaux gaziers le 27 novembre 2026. Plus de 57 kilomètres de canalisations sont prévus dans six régions, principalement en 2027. L’article Gaz renouvelables : où GRDF et GreenAlp vont-ils renforcer leurs réseaux ? est apparu en premier […]",
-  "pub": "2026-12-03",
-  "ts": 1796308311.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "Le Cyber Monday prolongé vous permet de vous offrir cette tablette Xiaomi POCO de 12,1 pouces pour moins de 210 €",
-  "lien": "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-cyber-monday-prolonge-vous-permet-vous-offrir-cette-tablette-xiaomi-poco-121-pouces-moins-210-12059/",
-  "auteur": "Mallory Delicourt, Journaliste",
-  "resume": "Avec son grand écran 2,5K, ses quatre haut-parleurs Dolby Atmos et sa batterie de 12 000 mAh, la tablette Xiaomi POCO Pad M1 a de quoi séduire les amateurs de films, de séries et de contenus multimédias. A l'occasion d'un Cyber Monday qui en a encore sous le pied, vous pouvez […]",
-  "pub": "2026-12-03",
-  "ts": 1796306400.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "PV Tech",
-  "titre": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds",
-  "lien": "https://www.pv-tech.org/eu-agripv-potential-9-twdc-exceeding-2030-solar-target-jrc/",
-  "auteur": "Shreeyashi Ojha",
-  "resume": "Europe's Joint Research Centre estimates EU farmland could support 1.8-9.1TWdc of agrivoltaic capacity, depending on environmental suitability criteria.",
-  "pub": "2026-12-03",
-  "ts": 1796299337.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Dans le solaire, Girasole Energies veut croître « quoi qu’il arrive »",
-  "lien": "https://www.greenunivers.com/2026/12/dans-le-solaire-girasole-energies-veut-croitre-quoi-quil-arrive-440284/",
-  "auteur": "Jean-Philippe Pié",
-  "resume": "Créé en 2022 Girasole Energies a vite prospéré dans le secteur alors porteur des toitures photovoltaïques. Au point de franchir en cette fin d’année le cap des 200 MW en service, dans 700 implantations et essentiellement par croissance organique. L’entreprise francilienne […]",
-  "pub": "2026-12-03",
-  "ts": 1796297506.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Sécurité énergétique : Bruxelles révolutionne l’approvisionnement en gaz",
-  "lien": "https://lenergeek.com/2026/12/03/securite-energetique-approvisionnement/",
-  "auteur": "Jehanne Duplaa",
-  "resume": "La Commission européenne révolutionne la sécurité énergétique en remplaçant les quotas de stockage de gaz par une norme d'approvisionnement flexible. Cette réforme intègre des mesures pour garantir la résilience des infrastructures face aux menaces actuelles. L’article Sécurité […]",
-  "pub": "2026-12-03",
-  "ts": 1796290068.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Le Centre spatial guyanais s’équipe d’une batterie de 18 MW/40 MWh",
-  "lien": "https://www.pv-magazine.fr/2026/12/03/le-centre-spatial-guyanais-sequipe-dune-batterie-de-18-mw-40-mwh/",
-  "auteur": "Gwénaëlle Deboutte",
-  "resume": "Le spécialiste du stockage par batteries équipera le Centre spatial guyanais de huit conteneurs d'une puissance totale de 18 MW et d'une capacité de 40 MWh. Raccordé aux installations photovoltaïques du site, le système doit contribuer à réduire le recours à la production […]",
-  "pub": "2026-12-03",
-  "ts": 1796288400.0,
-  "vu": "2026-12-04"
- },
- {
-  "source": "Enerzine",
-  "titre": "Les émissions de CO2 fossile diminuent en 2026",
-  "lien": "https://www.enerzine.com/les-emissions-de-co2-fossile-diminuent-en-2026/201586-2026-12",
-  "auteur": "La rédaction",
-  "resume": "Selon de nouvelles recherches du Global Carbon Project, les émissions mondiales de carbone d’origine fossile devraient diminuer de 0,4 % en 2026 – une évolution portée par l’expansion de l’énergie solaire et éolienne ainsi que par le conflit iranien. Le Global Carbon Budget 2026 […]",
-  "pub": "2026-12-03",
-  "ts": 1796278200.0,
-  "vu": "2026-12-03"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Solaire : ce que représentent les 30 MW de Plenitude au Kazakhstan",
-  "lien": "https://lenergeek.com/2026/12/03/plenitude-aral-solaire-kazakhstan-2026/",
-  "auteur": "Paolo Garoscio",
-  "resume": "Plenitude a annoncé le 2 décembre 2026 le démarrage de la production de sa centrale solaire d’Aral, au Kazakhstan. Avec ses 30 MW, elle devrait fournir 55 GWh d’électricité par an. Mais que représentent ces chiffres, et où en est le groupe dans le pays ? L’article Solaire : ce […]",
-  "pub": "2026-12-03",
-  "ts": 1796258084.0,
-  "vu": "2026-12-03"
- },
- {
-  "source": "Connaissance des Énergies",
-  "titre": "Électrifier avec trois convictions",
-  "lien": "https://www.connaissancedesenergies.org/tribune-actualite-energies/electrifier-avec-trois-convictions",
-  "auteur": "gery-lecerf",
-  "resume": "Pour mener à bien le challenge de la transition énergétique et de l’électrification, il est impératif d’avancer avec trois convictions.",
-  "pub": "2026-12-03",
-  "ts": 1796256000.0,
-  "vu": "2026-12-04"
  }
 ]
