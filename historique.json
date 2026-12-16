@@ -1,5 +1,265 @@
 [
  {
+  "source": "Transitions & Énergies",
+  "titre": "Poids lourds électriques, pourquoi ils sont l’avenir",
+  "lien": "https://www.transitionsenergies.com/poids-lourds-electriques-pourquoi-sont-avenir/",
+  "auteur": "La rédaction",
+  "resume": "La vente des camions électriques à batteries connait une progression fulgurante et inattendue en Chine depuis maintenant deux ans. Les progrès de la technologie chinoise, notamment en matière de batteries, sont en train de balayer les contraintes qui semblaient insurmontables à […]",
+  "pub": "2026-12-16",
+  "ts": 1797382741.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Stockage de gaz : la CRE relève les capacités d’injection garanties dans deux zones",
+  "lien": "https://lenergeek.com/2026/12/15/stockage-gaz-injection-capacites-fermes-atlantique-sud-ouest-cre-2027/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Au 1er avril 2027, le seuil de capacité ferme passera à 310 GWh par jour dans le Sud-Ouest et à 375 GWh par jour au point Atlantique. Ces chiffres mesurent un droit à injecter du gaz, pas un volume qui sera effectivement stocké. L’article Stockage de gaz : la CRE relève les […]",
+  "pub": "2026-12-15",
+  "ts": 1797371775.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine",
+  "titre": "Africa to add over 1.5 GW of batteries in 2026",
+  "lien": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026/",
+  "auteur": "Emiliano Bellini",
+  "resume": "Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent.",
+  "pub": "2026-12-15",
+  "ts": 1797349736.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "CleanTechnica",
+  "titre": "China Is Ordering Electric Cargo Ships in Batches. Europe Needs the Freight Contracts.",
+  "lien": "https://cleantechnica.com/2026/12/15/china-electric-cargo-ships-europe-freight-contracts/",
+  "auteur": "Michael Barnard",
+  "resume": "China’s large electric cargo-ship orders show how freight contracts can support standardized vessels, shared batteries and European industrial logistics.",
+  "pub": "2026-12-15",
+  "ts": 1797349515.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Le Parlement européen renforce les exigences en matière de contenu européen pour les appels d’offres sur les EnR",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/le-parlement-europeen-renforce-les-exigences-en-matiere-de-contenu-europeen-pour-les-appels-doffres-sur-les-enr/",
+  "auteur": "Francois Puthod",
+  "resume": "Le Parlement européen préconise des exigences plus strictes au niveau de l’UE concernant le contenu des projets dans le cadre des appels d’offres pour les énergies renouvelables, couvrant au moins 40 % des volumes annuels mis aux enchères ou 8 GW par État membre.",
+  "pub": "2026-12-15",
+  "ts": 1797348600.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Saft annonce la batterie d’IDEFIX pour Phobos en 2028",
+  "lien": "https://www.enerzine.com/saft-annonce-la-batterie-didefix-pour-phobos-en-2028/202523-2026-12",
+  "auteur": "La rédaction",
+  "resume": "Saft vient d’annoncer que sa batterie lithium-ion, fabriquée à Poitiers, doit alimenter le rover franco-allemand IDEFIX® lors de son exploration de Phobos à partir de 2028, dans le cadre de la mission MMX dirigée par la JAXA. Le système d’alimentation d’IDEFIX® repose sur une […]",
+  "pub": "2026-12-15",
+  "ts": 1797347700.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Bac à sable réglementaire : notre série en sept épisodes sur les nouvelles règles du raccordement",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/bac-a-sable-reglementaire-notre-serie-en-sept-episodes-sur-les-nouvelles-regles-du-raccordement/",
+  "auteur": "Marie Beyer",
+  "resume": "Raccordement flexible, pilotage à distance, stockage, consommation pilotable et vehicle-to-grid : en sept épisodes, pv magazine France a exploré les expérimentations réglementaires qui pourraient transformer l'intégration du solaire et du stockage au réseau électrique. Florilège […]",
+  "pub": "2026-12-15",
+  "ts": 1797346800.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "ACC : La Boucle Solaire est lancée",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/acc-la-boucle-solaire-est-lancee/",
+  "auteur": "Francois Puthod",
+  "resume": "Après avoir mis en place l'autoconsommation collective sur ses propres centrales, Phénix Solar lance La Boucle Solaire, une marque dédiée au partage local de l'énergie.",
+  "pub": "2026-12-15",
+  "ts": 1797345000.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Stockage par batteries : PowerUp aide à limiter les pertes",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/stockage-par-batteries-powerup-aide-a-limiter-les-pertes/",
+  "auteur": "Francois Puthod",
+  "resume": "Fournisseur de solutions pour l’analyse des batteries, PowerUp lance Decision Support Pack, une nouvelle extension de son logiciel Battery Insight destinée à limiter les pertes énergétiques et financières des installations de stockage.",
+  "pub": "2026-12-15",
+  "ts": 1797343200.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Contrats solaires S06 et S10 : le gouvernement relance leur résiliation",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/contrats-solaires-s06-et-s10-le-gouvernement-relance-leur-resiliation/",
+  "auteur": "Francois Puthod",
+  "resume": "Malgré le vote unanime du Sénat en faveur de la préservation des contrats photovoltaïques historiques, le gouvernement maintient la résiliation des contrats S6 et S10, mais épargne les S21.",
+  "pub": "2026-12-15",
+  "ts": 1797339600.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "Futura Sciences",
+  "titre": "IONOS à prix réduit : de l'espace et des ressources pour lancer son site",
+  "lien": "https://www.futura-sciences.com/conso/bons-plans/guides-tech-ionos-prix-reduit-espace-ressources-lancer-son-site-12150/",
+  "auteur": "Stanislas SAMUEL, Rédacteur web",
+  "resume": "Avec un tarif de 1,20 € TTC par mois pendant un an, IONOS propose une formule pour démarrer sur WordPress avec du stockage, des ressources supplémentaires et plusieurs outils intégrés.",
+  "pub": "2026-12-15",
+  "ts": 1797336000.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine",
+  "titre": "South Korea reviews electrical code changes for agrivoltaics, batteries",
+  "lien": "https://www.pv-magazine.com/2026/12/15/south-korea-reviews-electrical-code-changes-for-agrivoltaics-batteries/",
+  "auteur": "Brian Publicover",
+  "resume": "The South Korean government says a standards committee is reviewing 71 changes to the country's electrical rules, including new safety requirements for agrivoltaics, battery rooms and wind turbines.",
+  "pub": "2026-12-15",
+  "ts": 1797327845.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Budget 2027 : le gouvernement rétablit par le 49.3 l’arrêt des 222 000 contrats solaires de 2006 à 2010",
+  "lien": "https://www.lechodusolaire.fr/budget-2027-le-gouvernement-retablit-par-le-49-3-larret-des-222-000-contrats-solaires-de-2006-a-2010/",
+  "auteur": "F. Fassot",
+  "resume": "Le gouvernement a engagé le 14 décembre sa responsabilité sur le projet de loi de finances pour 2027, avec un texte qui rétablit la résiliation des contrats d’achat photovoltaïques de 2006 à 2010, dits S06 et S10. Le Sénat l’avait supprimée le 6 décembre par 341 voix contre 0 […]",
+  "pub": "2026-12-15",
+  "ts": 1797326691.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Photovoltaïque résidentiel : la part des projets proposés avec une TVA à 5,5% a presque doublé depuis janvier",
+  "lien": "https://www.lechodusolaire.fr/photovoltaique-residentiel-la-part-des-projets-proposes-avec-une-tva-a-55-a-presque-double-depuis-janvier/",
+  "auteur": "F. Fassot",
+  "resume": "Selon la quatrième édition du Baromètre du solaire de Revolt.eco, 32,7% des projets photovoltaïques résidentiels créés en novembre sont proposés avec une TVA à 5,5%, contre 17,2% en janvier. Les installateurs ont aussi vendu 5,6 projets chacun en moyenne, contre 4,4 en octobre […]",
+  "pub": "2026-12-15",
+  "ts": 1797326600.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "NW obtient plus de 225 M€ pour déployer 400 batteries de stockage en France et en Finlande",
+  "lien": "https://www.lechodusolaire.fr/nw-obtient-plus-de-225-me-pour-deployer-400-batteries-de-stockage-en-france-et-en-finlande/",
+  "auteur": "F. Fassot",
+  "resume": "Le groupe français NW a signé le 27 novembre un financement de projet de plus de 225 millions d’euros avec le Crédit Agricole et BPCE Energeco. Il porte sur 400 unités de stockage par batteries JBox, 200 en France et 200 en Finlande, soit environ 460 MW de puissance et 1,1 GWh […]",
+  "pub": "2026-12-15",
+  "ts": 1797326558.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Hello Watt ajoute le pilotage des batteries à son rachat du surplus solaire des particuliers",
+  "lien": "https://www.lechodusolaire.fr/hello-watt-ajoute-le-pilotage-des-batteries-a-son-rachat-du-surplus-solaire-des-particuliers/",
+  "auteur": "F. Fassot",
+  "resume": "Hello Watt étend aux batteries domestiques son offre de rachat piloté, qui achète depuis septembre le surplus solaire des particuliers 4 c€/kWh. Les foyers équipés d’une batterie de 10 kWh toucheront en plus un bonus d’au moins 100 euros par an, soit au moins 260 euros par an […]",
+  "pub": "2026-12-15",
+  "ts": 1797326485.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Zilo Énergie, Bohr Energie et Soren primés aux Trophées de l’innovation d’EnerGaïa",
+  "lien": "https://www.lechodusolaire.fr/zilo-energie-bohr-energie-et-soren-primes-aux-trophees-de-linnovation-denergaia/",
+  "auteur": "F. Fassot",
+  "resume": "Le Forum EnerGaïa a remis le 10 décembre à Montpellier les prix de la troisième édition de ses Trophées de l’innovation. Trois des cinq lauréats touchent au solaire : Zilo Énergie, Bohr Energie et Soren. Les deux autres prix sont revenus à Caldera et à Qair. Le prix Écosystème […]",
+  "pub": "2026-12-15",
+  "ts": 1797326427.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "À EnerGaïa, les fédérations des renouvelables fixent leurs attentes pour la présidentielle de 2027",
+  "lien": "https://www.lechodusolaire.fr/a-energaia-les-federations-des-renouvelables-fixent-leurs-attentes-pour-la-presidentielle-de-2027/",
+  "auteur": "F. Fassot",
+  "resume": "Réunis le 9 décembre pour la plénière d’ouverture du Forum EnerGaïa, à Montpellier, les responsables du SER, de France renouvelables, d’Enerplan et de la Fedene ont dit ce qu’ils attendent des candidats à l’élection présidentielle. Ils réclament des objectifs chiffrés, un cadre […]",
+  "pub": "2026-12-15",
+  "ts": 1797326362.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Sol Solidaire subventionne six projets d’autoconsommation collective de bailleurs sociaux",
+  "lien": "https://www.lechodusolaire.fr/sol-solidaire-subventionne-six-projets-dautoconsommation-collective-de-bailleurs-sociaux/",
+  "auteur": "F. Fassot",
+  "resume": "L’association Sol Solidaire a dévoilé le 9 décembre, au Forum EnerGaïa de Montpellier, les six lauréats de son appel à projets 2026. Portés par cinq bailleurs sociaux, en métropole et à La Réunion, ces projets d’autoconsommation collective recevront près de 120 000 euros de […]",
+  "pub": "2026-12-15",
+  "ts": 1797326315.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Zilo Énergie ouvre une collecte de 1 M€ pour déployer son abonnement solaire piloté",
+  "lien": "https://www.lechodusolaire.fr/zilo-energie-ouvre-une-collecte-de-1-me-pour-deployer-son-abonnement-solaire-pilote/",
+  "auteur": "F. Fassot",
+  "resume": "Zilo Énergie, qui équipe les particuliers d’une installation solaire avec batterie et pilotage sur abonnement, a ouvert le 9 décembre une collecte de 1 M€ en obligations rémunérées à 8% brut par an, sur les plateformes Enerfip et Lumo, pour financer ses prochains déploiements […]",
+  "pub": "2026-12-15",
+  "ts": 1797326291.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "Ensol revendique 3 M€ d’installations solaires signées en un mois",
+  "lien": "https://www.lechodusolaire.fr/ensol-revendique-3-me-dinstallations-solaires-signees-en-un-mois/",
+  "auteur": "F. Fassot",
+  "resume": "L’installateur solaire résidentiel Ensol annonce avoir sécurisé en un mois 3 millions d’euros d’installations photovoltaïques. La start-up, qui a réalisé 7 millions d’euros de chiffre d’affaires en 2025, attribue cette progression à la hausse des tarifs de l’électricité et dit […]",
+  "pub": "2026-12-15",
+  "ts": 1797326245.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "L'Écho du Solaire",
+  "titre": "SolarEdge présente un optimiseur pour deux panneaux qui détecte les arcs électriques",
+  "lien": "https://www.lechodusolaire.fr/solaredge-presente-un-optimiseur-pour-deux-panneaux-qui-detecte-les-arcs-electriques/",
+  "auteur": "F. Fassot",
+  "resume": "SolarEdge a dévoilé le 9 décembre au Forum EnerGaïa, à Montpellier, l’Optimiseur de Puissance Duo, destiné aux installations solaires tertiaires et industrielles. Raccordé à deux modules, il suit séparément le point de puissance maximale (MPPT) de chacun et intègre une fonction […]",
+  "pub": "2026-12-15",
+  "ts": 1797326219.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "L’exonération d’accise en ACC, c’est fini !",
+  "lien": "https://www.pv-magazine.fr/2026/12/15/lexoneration-daccise-en-acc-cest-fini/",
+  "auteur": "Francois Puthod",
+  "resume": "L’adoption, hier, de la partie « recettes » du budget 2027 grâce au 49-3 du gouvernement entraîne la fin du tarif nul d’accise pour les opérations d’autoconsommation collective.",
+  "pub": "2026-12-15",
+  "ts": 1797319800.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "Energy-Storage.news",
+  "titre": "Australia trims Cheaper Home Batteries Program subsidies for residential energy storage by AU$3.2 billion",
+  "lien": "https://www.energy-storage.news/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo/",
+  "auteur": "George Heynes",
+  "resume": "The Australian government will cut AU$3.2 billion (US$2.08 billion) from its Cheaper Home Batteries Program, capping eligible system sizes and closing the scheme a year early.",
+  "pub": "2026-12-15",
+  "ts": 1797308638.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "L’« œil électronique » pour les tempêtes solaires décroche un contrat de 400 000 £ avec l’ESA",
+  "lien": "https://www.enerzine.com/l-oeil-electronique-pour-les-tempetes-solaires-decroche-un-contrat-de-400-000-avec-lesa/202467-2026-12",
+  "auteur": "La rédaction",
+  "resume": "Des chercheurs de l’Université de Surrey ont obtenu un contrat de 400 000 £ avec l’Agence spatiale européenne (ESA) et la UKSA afin de développer leur instrument à particules de haute énergie (HEPI) pour en faire un modèle d’évaluation avant vol, faisant ainsi passer cette […]",
+  "pub": "2026-12-15",
+  "ts": 1797307800.0,
+  "vu": "2026-12-16"
+ },
+ {
+  "source": "Transitions & Énergies",
+  "titre": "L’Allemagne a besoin en urgence de capacités de secours de production électrique",
+  "lien": "https://www.transitionsenergies.com/allemagne-besoin-capacites-secours-production-electrique/",
+  "auteur": "La rédaction",
+  "resume": "Avoir une politique énergétique construite prioritairement avec les renouvelables intermittents (éolien et solaire) présente de nombreux inconvénients techniques comme économiques. On peut les nier et les cacher, mais pas indéfiniment. L’Allemagne en est un bon exemple. Elle est […]",
+  "pub": "2026-12-15",
+  "ts": 1797298384.0,
+  "vu": "2026-12-16"
+ },
+ {
   "source": "CleanTechnica",
   "titre": "EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It",
   "lien": "https://cleantechnica.com/2026/12/14/eu-uk-tca-rules-of-origin-europe-cannot-build-a-battery-industry-while-weakening-the-rules-designed-to-support-it/",
@@ -740,6 +1000,16 @@
   "vu": "2026-12-09"
  },
  {
+  "source": "INES",
+  "titre": "Remplacer l’argent par du cuivre : quel impact sur la fiabilité des panneaux solaires ?",
+  "lien": "https://www.ines-solaire.org/news/remplacer-largent-par-du-cuivre-quel-impact-sur-la-fiabilite-des-panneaux-solaires/",
+  "auteur": "",
+  "resume": "",
+  "pub": "2026-12-09",
+  "ts": 1796828063.0,
+  "vu": "2026-12-16"
+ },
+ {
   "source": "pv magazine France",
   "titre": "[En direct d’Energaïa] Voltec présente un module photovoltaïque cadré de seulement 7,5 kg",
   "lien": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-voltec-presente-un-module-photovoltaique-cadre-de-seulement-75-kg/",
@@ -1348,35 +1618,5 @@
   "pub": "2026-12-06",
   "ts": 1796544000.0,
   "vu": "2026-12-06"
- },
- {
-  "source": "pv magazine",
-  "titre": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
-  "lien": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
-  "auteur": "Emiliano Bellini",
-  "resume": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes.",
-  "pub": "2026-12-05",
-  "ts": 1796461200.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Solaire : pourquoi Amarenco réunit 147 centrales dans un seul financement",
-  "lien": "https://lenergeek.com/2026/12/05/amarenco-sonata-2-financement-photovoltaique-147-centrales/",
-  "auteur": "Paolo Garoscio",
-  "resume": "Amarenco a sécurisé 72 millions d’euros auprès du Crédit Agricole pour construire 147 centrales photovoltaïques. Derrière les 47,4 MWc de Sonata 2, il y a surtout des installations de taille très différente à financer ensemble. L’article Solaire : pourquoi Amarenco réunit 147 […]",
-  "pub": "2026-12-05",
-  "ts": 1796456034.0,
-  "vu": "2026-12-05"
- },
- {
-  "source": "CleanTechnica",
-  "titre": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
-  "lien": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
-  "auteur": "Guest Contributor",
-  "resume": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and […]",
-  "pub": "2026-12-05",
-  "ts": 1796428920.0,
-  "vu": "2026-12-05"
  }
 ]
