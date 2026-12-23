@@ -1,6 +1,166 @@
 [
  {
   "source": "pv magazine France",
+  "titre": "Cyberattaques contre des parcs solaires et éoliens : la Pologne désigne une unité des services secrets russes",
+  "lien": "https://www.pv-magazine.fr/2026/12/23/cyberattaques-contre-des-parcs-solaires-et-eoliens-la-pologne-designe-une-unite-des-services-secrets-russes/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "Le gouvernement polonais attribue à une unité du Service fédéral de sécurité russe (FSB) les cyberattaques menées en décembre 2025 contre au moins 30 parcs éoliens et solaires. Alors que ces installations n'ont pas subi d'interruption de production, l'affaire souligne les enjeux […]",
+  "pub": "2026-12-23",
+  "ts": 1798030800.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Stockage par batteries : une base de données recense près de 5 000 projets dans le monde",
+  "lien": "https://www.pv-magazine.fr/2026/12/23/stockage-par-batteries-une-base-de-donnees-recense-pres-de-5-000-projets-dans-le-monde/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "La plateforme Battery Storage Projects, développée par le cabinet indien Blackridge Research & Consulting, suit 4 927 projets de stockage stationnaire par batteries raccordés au réseau dans 60 pays. Elle rassemble des données sur leurs caractéristiques techniques, les […]",
+  "pub": "2026-12-23",
+  "ts": 1798023600.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Avis de marchés publics dans le PV en France",
+  "lien": "https://www.pv-magazine.fr/2026/12/23/avis-de-marches-publics-dans-le-pv-en-france-152/",
+  "auteur": "Francois Puthod",
+  "resume": "Retrouvez chaque semaine dans pv magazine les appels d’offres publiés relatifs aux projets photovoltaïques en France.",
+  "pub": "2026-12-23",
+  "ts": 1798016400.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "EDF power solutions et BattMan Energy financent quatre projets de batteries au Danemark",
+  "lien": "https://www.pv-magazine.fr/2026/12/23/edf-power-solutions-et-battman-energy-financent-quatre-projets-de-batteries-au-danemark/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "Les deux entreprises EDF power solutions et BattMan Energy ont conclu un accord de financement pour quatre installations de stockage par batteries, représentant une puissance cumulée de 178 MW et une capacité de 549 MWh. Situés dans différentes régions du Danemark, les projets […]",
+  "pub": "2026-12-23",
+  "ts": 1798014600.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "L’Italie a installé 6,3 GW de capacités solaires au cours des onze premiers mois de 2026",
+  "lien": "https://www.pv-magazine.fr/2026/12/23/litalie-a-installe-63-gw-de-capacites-solaires-au-cours-des-onze-premiers-mois-de-2026/",
+  "auteur": "Gwénaëlle Deboutte",
+  "resume": "L’Italie a ajouté 6,32 GW de capacités photovoltaïques entre janvier et novembre 2026, soit un niveau proche des 6,4 GW installés sur l’ensemble de l’année 2025, selon le gestionnaire du réseau électrique Terna. La puissance photovoltaïque cumulée installée dans le pays a ainsi […]",
+  "pub": "2026-12-23",
+  "ts": 1798011000.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Déchets de biogaz : des scientifiques développent un acide humique artificiel enrichi en azote",
+  "lien": "https://www.enerzine.com/dechets-de-biogaz-des-scientifiques-developpent-un-acide-humique-artificiel-enrichi-en-azote/202656-2026-12",
+  "auteur": "La rédaction",
+  "resume": "La production de biogaz est largement reconnue comme un moyen durable de produire de l’énergie renouvelable à partir de déchets agricoles. Cependant, ce processus laisse derrière lui d’énormes quantités de résidus organiques humides appelés digestat de biogaz. Ces résidus […]",
+  "pub": "2026-12-23",
+  "ts": 1798006200.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Shell quitte le capital de Silicon Ranch alors que le producteur solaire pourrait presque doubler ses capacités",
+  "lien": "https://lenergeek.com/2026/12/23/shell-solaire-americain-silicon-ranch-apollo/",
+  "auteur": "Aurélie Giraud",
+  "resume": "Aux États-Unis, les fonds du gestionnaire d’actifs Apollo s’apprêtent à devenir les premiers actionnaires de Silicon Ranch. Le producteur indépendant d’électricité dispose déjà de 4,5 GW en exploitation et de 4 GW supplémentaires sous contrat ou en construction. L’article Shell […]",
+  "pub": "2026-12-23",
+  "ts": 1798004700.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Des réseaux de lithium imprimés par sérigraphie ouvrent la voie à des batteries plus énergétiques et plus durables",
+  "lien": "https://www.enerzine.com/des-reseaux-de-lithium-imprimes-par-serigraphie-ouvrent-la-voie-a-des-batteries-plus-energetiques-et-plus-durables/202449-2026-12",
+  "auteur": "La rédaction",
+  "resume": "Le développement des véhicules électriques de nouvelle génération, de l’électronique portable et des systèmes avancés de stockage d’énergie exige des batteries au lithium métallique alliant haute densité énergétique et stabilité de cyclage à long terme. Cependant, les anodes […]",
+  "pub": "2026-12-23",
+  "ts": 1797999000.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "L’Italie produit davantage d’électricité solaire et éolienne… et brûle davantage de gaz",
+  "lien": "https://lenergeek.com/2026/12/22/italie-electricite-gaz-renouvelables-facture-energetique-2026/",
+  "auteur": "Paolo Garoscio",
+  "resume": "La facture énergétique italienne devrait dépasser les 60 milliards d’euros en 2026. Malgré la progression du photovoltaïque et de l’éolien, les centrales à gaz ont été particulièrement sollicitées cet été. La production hydroélectrique, elle, a fortement reculé. L’article […]",
+  "pub": "2026-12-22",
+  "ts": 1797952500.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Quels arguments pour contester la résiliation des contrats solaires « S6-S10 » ?",
+  "lien": "https://www.greenunivers.com/2026/12/quels-arguments-pour-contester-la-resiliation-des-contrats-solaires-s6-s10-442456/",
+  "auteur": "GreenUnivers",
+  "resume": "La résiliation des contrats solaires S06-S10 prévue par la loi de finances pour 2027 à son article 165 (ex article 82) fait l’objet de cinq contestations parlementaires devant le Conseil constitutionnel. Le spectre est large, allant des députés LFI aux sénateurs Les […]",
+  "pub": "2026-12-22",
+  "ts": 1797951936.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "Objectif Énergies et le Crédit Agricole du Finistère signent un accord de partenariat",
+  "lien": "https://www.pv-magazine.fr/2026/12/22/objectif-energies-et-le-credit-agricole-du-finistere-signent-un-accord-de-partenariat/",
+  "auteur": "Francois Puthod",
+  "resume": "Objectif Énergies s’associe au Crédit Agricole du Finistère pour accompagner la transition énergétique des professionnels bretons.",
+  "pub": "2026-12-22",
+  "ts": 1797951600.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "Enerplan",
+  "titre": "Remise en cause des contrats solaires",
+  "lien": "https://www.enerplan.asso.fr/remise-en-cause-des-contrats-solaires/",
+  "auteur": "Marlène CHALVIN",
+  "resume": "",
+  "pub": "2026-12-22",
+  "ts": 1797951188.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Énergies renouvelables : l’Europe doit plus que doubler le rythme d’ici à 2030",
+  "lien": "https://lenergeek.com/2026/12/22/energies-renouvelables-europe-objectif-2030-eurostat/",
+  "auteur": "Jean-Baptiste Giraud",
+  "resume": "Les énergies renouvelables représentent désormais plus du quart de l’énergie consommée dans l’Union européenne. Une progression qui paraît encourageante. Jusqu’à ce qu’on la compare à celle que les Vingt-Sept doivent réaliser dans les cinq prochaines années. L’article Énergies […]",
+  "pub": "2026-12-22",
+  "ts": 1797948900.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "GreenUnivers",
+  "titre": "Entraîné par la croissance du stockage, Entech poursuit sa mutation",
+  "lien": "https://www.greenunivers.com/2026/12/entraine-par-la-croissance-du-stockage-entech-poursuit-sa-mutation-441884/",
+  "auteur": "Jacopo Landi",
+  "resume": "Son chiffre d’affaires est monté à 76 M€ en 2025 et, en 2026 il était déjà presque à 72 M€ pour le premier semestre. La société bretonne Entech, cotée en Bourse, embauche et veut s’installer à l’international. Un bureau a été ouvert L’article Entraîné par la croissance du […]",
+  "pub": "2026-12-22",
+  "ts": 1797948439.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
+  "titre": "ZNI : la CRE valide la réforme du tarif S24 mais défend les petites installations",
+  "lien": "https://www.pv-magazine.fr/2026/12/22/la-cre/",
+  "auteur": "Marie Beyer",
+  "resume": "Dans son avis du 8 décembre, le régulateur approuve la refonte du guichet ouvert pour le photovoltaïque sur bâtiment en zones non interconnectées. Il demande au gouvernement de corriger la baisse prévue pour les installations de moins de 9 kWc et de relever leurs objectifs.",
+  "pub": "2026-12-22",
+  "ts": 1797948000.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "L'EnerGeek",
+  "titre": "Stocks stratégiques de gazole : pourquoi la baisse des prix peut survivre au déstockage",
+  "lien": "https://lenergeek.com/2026/12/22/stocks-strategiques-gazole-mecanisme-prix-fevrier-2027/",
+  "auteur": "Aurélie Giraud",
+  "resume": "Le gouvernement souhaite prolonger jusqu'à fin février 2027 les effets de la mobilisation des stocks stratégiques de gazole, alors même que la vente de ce carburant aux distributeurs doit s'achever fin janvier. Le mécanisme prévu par le décret du 23 octobre permet justement de […]",
+  "pub": "2026-12-22",
+  "ts": 1797947340.0,
+  "vu": "2026-12-23"
+ },
+ {
+  "source": "pv magazine France",
   "titre": "Une centrale solaire de 2 MWc en autoconsommation collective sur le toit du groupe SEB",
   "lien": "https://www.pv-magazine.fr/2026/12/22/une-centrale-solaire-de-2-mwc-en-autoconsommation-collective-sur-le-toit-du-groupe-seb/",
   "auteur": "Francois Puthod",
@@ -1478,55 +1638,5 @@
   "pub": "2026-12-13",
   "ts": 1797135000.0,
   "vu": "2026-12-13"
- },
- {
-  "source": "CleanTechnica",
-  "titre": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
-  "lien": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
-  "auteur": "Tina Casey",
-  "resume": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas?",
-  "pub": "2026-12-12",
-  "ts": 1797088451.0,
-  "vu": "2026-12-12"
- },
- {
-  "source": "pv magazine",
-  "titre": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-  "lien": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
-  "auteur": "Matthew Lynas",
-  "resume": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics […]",
-  "pub": "2026-12-12",
-  "ts": 1797062400.0,
-  "vu": "2026-12-12"
- },
- {
-  "source": "pv magazine",
-  "titre": "Spain allocates €581 million to 722 renewable energy projects",
-  "lien": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
-  "auteur": "Brian Publicover",
-  "resume": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding.",
-  "pub": "2026-12-12",
-  "ts": 1797055200.0,
-  "vu": "2026-12-12"
- },
- {
-  "source": "Enerzine",
-  "titre": "Cinq projets pour préparer l’injection de gaz issu de la gazéification hydrothermale",
-  "lien": "https://www.enerzine.com/cinq-projets-pour-preparer-linjection-de-gaz-issu-de-la-gazeification-hydrothermale/202271-2026-12",
-  "auteur": "La rédaction",
-  "resume": "En France, cinq projets retenus doivent préparer l’injection dans les réseaux du gaz renouvelable et bas-carbone produit par gazéification hydrothermale à partir de résidus organiques humides. Les travaux porteront notamment sur la caractérisation du gaz et sa compatibilité avec […]",
-  "pub": "2026-12-12",
-  "ts": 1797052200.0,
-  "vu": "2026-12-12"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Solaire flottant à Mazerolles, l’enquête publique est ouverte jusqu’au 11 janvier",
-  "lien": "https://lenergeek.com/2026/12/12/mazerolles-photovoltaique-flottant-enquete-2026-1412/",
-  "auteur": "Paolo Garoscio",
-  "resume": "Dans les Landes, le projet prévoit des panneaux solaires sur un bassin qui stocke déjà de l’eau issue d’un forage géothermique. Le public peut se prononcer sur la demande de permis jusqu’au 11 janvier 2027 à 17 heures. L’article Solaire flottant à Mazerolles, l’enquête publique […]",
-  "pub": "2026-12-12",
-  "ts": 1797039892.0,
-  "vu": "2026-12-12"
  }
 ]
