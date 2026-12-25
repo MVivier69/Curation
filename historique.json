@@ -1,5 +1,45 @@
 [
  {
+  "source": "pv magazine",
+  "titre": "Agrivoltaic system increases grape production at Spanish vineyard",
+  "lien": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+  "auteur": "Brian Publicover",
+  "resume": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher […]",
+  "pub": "2026-12-25",
+  "ts": 1798187400.0,
+  "vu": "2026-12-25"
+ },
+ {
+  "source": "Enerzine",
+  "titre": "Un cadre de modélisation transforme les vibrations du quotidien en énergie et en informations",
+  "lien": "https://www.enerzine.com/un-cadre-de-modelisation-transforme-les-vibrations-du-quotidien-en-energie-et-en-informations/202456-2026-12",
+  "auteur": "La rédaction",
+  "resume": "Une nouvelle technologie pourrait permettre aux dispositifs portables de dépendre à terme moins des batteries et davantage des vibrations générées par l’utilisateur. Le modèle, développé par l’université de Surrey et son entreprise dérivée Z-PULSE, prédit la quantité […]",
+  "pub": "2026-12-25",
+  "ts": 1798179000.0,
+  "vu": "2026-12-25"
+ },
+ {
+  "source": "Transitions & Énergies",
+  "titre": "Quand les « trous noirs » éoliens et solaires contraignent les usines à fermer",
+  "lien": "https://www.transitionsenergies.com/trous-noirs-eoliens-solaires-contraignent-usines-fermer/",
+  "auteur": "La rédaction",
+  "resume": "Quand les productions d’électricité renouvelables intermittentes, éoliennes et solaires, s’effondrent faute de vent et d’ensoleillement, les prix de l’électricité flambent en Europe. Dans certaines régions d’Europe, des usines qui achètent tout ou partie de leurs MWh sur le […]",
+  "pub": "2026-12-25",
+  "ts": 1798162106.0,
+  "vu": "2026-12-25"
+ },
+ {
+  "source": "Actu-Environnement",
+  "titre": "Le projet d'arrêté « délimiter et classer » introduit les eaux territoriales",
+  "lien": "https://www.actu-environnement.com/ae/news/ce-projet-arrete-delimiter-classer-introduit-eaux-territoriales-consultation-48966.php4",
+  "auteur": "",
+  "resume": "Après une révision en 2022, de nouvelles évolutions vont être apportées à l'arrêté relatif aux méthodes et aux critères à mettre en oeuvre pour délimiter et classer les masses d'eau (arrêté dit « délimiter et classer »). Le projet de texte introdu...",
+  "pub": "2026-12-24",
+  "ts": 1798125105.0,
+  "vu": "2026-12-25"
+ },
+ {
   "source": "L'Écho du Solaire",
   "titre": "Contrats solaires de 2006 à 2010 : l’État demande aux grandes centrales de trouver un acheteur avant le 22 janvier",
   "lien": "https://www.lechodusolaire.fr/contrats-solaires-de-2006-a-2010-letat-demande-aux-grandes-centrales-de-trouver-un-acheteur-avant-le-22-janvier/",
@@ -1617,196 +1657,6 @@
   "resume": "A joint letter from T&E, European Metals, and Cefic calls for no further delays to the EU–UK TCA rules of origin for EVs and batteries. Europe’s battery materials producers committed substantial capital to European production capacity, responding to the EU’s ambition to build a […]",
   "pub": "2026-12-15",
   "ts": 1797295215.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Hydrogène renouvelable, Messer investit dans quatre sites de Lhyfe et s’engage à acheter pendant dix ans",
-  "lien": "https://lenergeek.com/2026/12/14/lhyfe-messer-quatre-sites-accord-hydrogene-decembre-2026/",
-  "auteur": "Paolo Garoscio",
-  "resume": "L’opération finalisée le 10 décembre associe une prise de participation de 30 % et un contrat de fourniture. Lhyfe reste l’exploitant des quatre sites et a revu à la baisse sa prévision de ventes pour 2026. L’article Hydrogène renouvelable, Messer investit dans quatre sites de […]",
-  "pub": "2026-12-14",
-  "ts": 1797284959.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Budget : Matignon résilie les contrats « S6-S10 », épargne les « S21 », réhausse le Fonds chaleur",
-  "lien": "https://www.greenunivers.com/2026/12/budget-matignon-epargne-les-contrats-s21-resilie-les-s6-s10-rehausse-le-fonds-chaleur-441648/",
-  "auteur": "Paul Messad",
-  "resume": "Le gouvernement a enteriné ce jour la première partie du projet de loi de Finances (PLF) pour 2027 consacrée aux « recettes ». Il a engagé dans le même temps sa responsabilité sur la seconde partie concernant les « dépenses ». L’examen des motions de censure est prévu mercredi […]",
-  "pub": "2026-12-14",
-  "ts": 1797266538.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Futura Sciences",
-  "titre": "Depuis plus d’un siècle, Jupiter rapproche un courant de débris vers la Terre : c’est l’une des raisons pour lesquelles nos nuits de décembre sont de plus en plus spectaculaires",
-  "lien": "https://www.futura-sciences.com/sciences/actualites/geminides-depuis-plus-siecle-jupiter-rapproche-courant-debris-vers-terre-cest-raisons-lesquelles-nos-nuits-decembre-sont-plus-plus-spectaculaires-140184/",
-  "auteur": "Hugo Ruher, Journaliste scientifique",
-  "resume": "De par sa taille impressionnante, Jupiter a une influence considérable sur notre Système Solaire. La géante gazeuse aurait même un pouvoir inattendu : favoriser l’apparition d’étoiles filantes sur Terre. Un phénomène qui révèle les mécanismes gravitationnels complexes qui se […]",
-  "pub": "2026-12-14",
-  "ts": 1797264475.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Incendie mortel dans une usine d’onduleurs chinoise",
-  "lien": "https://www.pv-magazine.fr/2026/12/14/incendie-mortel-dans-une-usine-donduleurs-chinoise/",
-  "auteur": "Francois Puthod",
-  "resume": "Un incendie, survenu dans une usine de fabrication d’onduleurs de la société Deye ainsi que dans une usine d’emballage adjacente, dans l’est de la Chine, a fait trois morts et 33 blessés. Le fabricant chinois d’onduleurs est actuellement en train d’évaluer les répercussions sur […]",
-  "pub": "2026-12-14",
-  "ts": 1797263700.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Enerplan",
-  "titre": "Nouvelle rubrique sur le site SOCOL : Chaleur solaire et Industrie",
-  "lien": "https://www.enerplan.asso.fr/nouvelle-rubrique-sur-le-site-socol-chaleur-solaire-et-industrie/",
-  "auteur": "Marlène CHALVIN",
-  "resume": "",
-  "pub": "2026-12-14",
-  "ts": 1797262477.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "NW souscrit un emprunt de 225 M€ pour ses batteries",
-  "lien": "https://www.greenunivers.com/2026/12/nw-souscrit-un-emprunt-de-225-me-pour-ses-batteries-441578/",
-  "auteur": "Jean-Philippe Pié",
-  "resume": "NW boucle un financement de projets de 225 M€ fournis par le groupe Crédit Agricole* et par BPCE Energéco. Il porte sur la mise en service de 400 batteries d’un peu plus de 1 MW chacune, en l’occurrence 200 en France et autant en Finlande. Ces batteries baptisées JBox […]",
-  "pub": "2026-12-14",
-  "ts": 1797261824.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "Engie vend 30% de Storengy pour financer son réseau électrique britannique",
-  "lien": "https://www.greenunivers.com/2026/12/engie-vend-30-de-storengy-pour-financer-son-reseau-electrique-britannique-441561/",
-  "auteur": "Thomas Blosseville",
-  "resume": "Engie officialise la cession d’une partie de sa filiale Storengy France à la Caisse des Dépôts. L’opération évoquée en septembre portera finalement sur 30% des activités françaises de la filiale spécialisée dans le stockage souterrain de gaz naturel, qui L’article Engie vend 30% […]",
-  "pub": "2026-12-14",
-  "ts": 1797258770.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Hybridation : la CRE valide la hausse du seuil de raccordement à 25 MW et demande l'étude d'autres extensions",
-  "lien": "https://www.actu-environnement.com/ae/news/cre-hybridation-raccordement-25mw-hta-48924.php4",
-  "auteur": "",
-  "resume": "Sans surprise, la Commission de régulation de l'énergie (CRE) est favorable au projet d'arrêté permettant le raccordement dérogatoire des installations hybrides, comprenant production et stockage, jusqu'à 25 mégawatts sur le réseau de distribution...",
-  "pub": "2026-12-14",
-  "ts": 1797258744.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Harmony Energies met en service un nouveau BESS de 100 MW / 200 MWh en France",
-  "lien": "https://www.pv-magazine.fr/2026/12/14/harmony-energies-met-en-service-un-nouveau-bess-de-100-mw-200-mwh-en-france/",
-  "auteur": "Marie Beyer",
-  "resume": "La filiale du producteur d'électricité suisse a mis sous tension son site de stockage de Foriaux, en Normandie. C'est le deuxième projet à grande échelle de l'opérateur en France.",
-  "pub": "2026-12-14",
-  "ts": 1797256800.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Comment les ICPE doivent s'adapter aux nouvelles règles d'épandage",
-  "lien": "https://www.actu-environnement.com/ae/news/icpe-epandage-socle-commun-mfsc-48923.php4",
-  "auteur": "",
-  "resume": "Un nouveau texte d'application du « socle commun » des matières fertilisantes et supports de culture (MFSC) est paru au Journal officiel du 13 décembre. Cet arrêté du 8 décembre précise comment les installations classées pour la protection de l'en...",
-  "pub": "2026-12-14",
-  "ts": 1797255031.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Actu-Environnement",
-  "titre": "Règlement sur la tarification réseau : le Conseil veut préserver la subsidiarité",
-  "lien": "https://www.actu-environnement.com/ae/news/reglement-tarification-reseaux-electriques-conseil-ue-48922.php4",
-  "auteur": "",
-  "resume": "Les ministres européens de l'énergie ont arrêté, le 10 décembre, leur position sur la proposition de règlement sur les redevances de réseaux électriques, présentée par la Commission européenne en mars dernier dans l'objectif de réduire les facture...",
-  "pub": "2026-12-14",
-  "ts": 1797254799.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "pv magazine France",
-  "titre": "Le Groupe Silicéo rachète Solengie",
-  "lien": "https://www.pv-magazine.fr/2026/12/14/le-groupe-siliceo-rachete-solengie/",
-  "auteur": "Francois Puthod",
-  "resume": "Le Groupe Silicéo renforce son maillage dans le Grand Ouest avec l’acquisition de l’installateur photovoltaïque Solengie.",
-  "pub": "2026-12-14",
-  "ts": 1797253200.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "pv magazine",
-  "titre": "US government opens tariff probes into imported batteries, energy storage systems",
-  "lien": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems/",
-  "auteur": "Emiliano Bellini",
-  "resume": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027.",
-  "pub": "2026-12-14",
-  "ts": 1797250203.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "Energy-Storage.news",
-  "titre": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
-  "lien": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
-  "auteur": "Shreeyashi Ojha",
-  "resume": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
-  "pub": "2026-12-14",
-  "ts": 1797249066.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "GreenUnivers",
-  "titre": "L’échelonnement des arrêts des centrales au menu du CSE",
-  "lien": "https://www.greenunivers.com/2026/12/lechelonnement-des-arrets-des-centrales-au-menu-du-cse-441515/",
-  "auteur": "GreenUnivers",
-  "resume": "De nouveaux textes s’ajoutent pour examen au Conseil supérieur de l’énergie du 17 décembre prochain. Le plus attendu relève des échelonnements d’arrêts de centrales solaires et éoliennes pour la gestion des prix négatifs de l’électricité. RTE alerte L’article L’échelonnement des […]",
-  "pub": "2026-12-14",
-  "ts": 1797248960.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Engie prévoit de céder 30 % de Storengy France à la Caisse des Dépôts",
-  "lien": "https://lenergeek.com/2026/12/14/engie-storengy-france-caisse-des-depots-stockage-gaz-14-decembre-2026/",
-  "auteur": "Aurélie Giraud",
-  "resume": "L’accord annoncé le 14 décembre doit faire entrer la Caisse des Dépôts au capital du premier opérateur français de stockage souterrain de gaz. Engie conserverait le contrôle et prévoit de réduire sa dette nette de 1,3 milliard d’euros. L’article Engie prévoit de céder 30 % de […]",
-  "pub": "2026-12-14",
-  "ts": 1797241559.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Batteries stationnaires, l’UE maintient le papier pour les consignes de sécurité des particuliers",
-  "lien": "https://lenergeek.com/2026/12/14/batteries-stationnaires-notices-numeriques-papier-pe-cons-52-26/",
-  "auteur": "Jean-Baptiste Giraud",
-  "resume": "Le Conseil a approuvé un règlement qui autorise les notices numériques pour le stockage stationnaire. Les fabricants devront toutefois fournir d’emblée les consignes de sécurité sur papier pour les équipements que des particuliers sont susceptibles d’utiliser. L’article […]",
-  "pub": "2026-12-14",
-  "ts": 1797238140.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "pv magazine France",
-  "titre": "GreenYellow entame deux nouveaux projets de solarisation aux Açores",
-  "lien": "https://www.pv-magazine.fr/2026/12/14/greenyellow-entame-deux-nouveaux-projets-de-solarisation-aux-acores/",
-  "auteur": "Francois Puthod",
-  "resume": "Le producteur français poursuit le développement de ses activités au Portugal avec deux nouveaux projets photovoltaïques dans l'archipel des Açores.",
-  "pub": "2026-12-14",
-  "ts": 1797235200.0,
-  "vu": "2026-12-15"
- },
- {
-  "source": "L'EnerGeek",
-  "titre": "Chauffage solaire combiné : le bonus CEE arrive à échéance le 31 décembre",
-  "lien": "https://lenergeek.com/2026/12/14/chauffage-solaire-coup-de-pouce-decembre/",
-  "auteur": "La Rédaction",
-  "resume": "Pour remplacer une chaudière au fioul ou au gaz, le bonus CEE du solaire combiné vise les travaux engagés avant le 1er janvier 2027, sans appoint fossile. L’article Chauffage solaire combiné : le bonus CEE arrive à échéance le 31 décembre est apparu en premier sur L'EnerGeek .",
-  "pub": "2026-12-14",
-  "ts": 1797231804.0,
   "vu": "2026-12-15"
  }
 ]
